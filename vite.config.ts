@@ -33,7 +33,15 @@ function inlineBootScript(): Plugin {
  * To switch back to real React one day: install react and react-dom, then replace
  * preact() below by react() from @vitejs/plugin-react and remove the aliases.
  */
+/**
+ * Where the site lives. Empty on a custom domain (https://noel.example.com/),
+ * "/christmas-landing-page" on https://calligramien.github.io/christmas-landing-page/.
+ * GitHub Actions fills it in automatically (see .github/workflows/deploy.yml).
+ */
+const basePath = (process.env.VITE_BASE_PATH ?? '').replace(/\/+$/, '');
+
 export default defineConfig({
+  base: `${basePath}/`,
   plugins: [preact({ prerender: { enabled: false } }), inlineBootScript()],
   resolve: {
     alias: {

@@ -32,11 +32,17 @@ export const LINKS = {
   acuityResizeScript: 'https://embed.acuityscheduling.com/js/embed.js',
 } as const;
 
+/**
+ * Address of the sales page. "/" on a custom domain, "/christmas-landing-page/" on the
+ * github.io address: Vite works it out at build time (see "base" in vite.config.ts).
+ */
+export const HOME_PATH = import.meta.env.BASE_URL;
+
 /** Files served from the "public" folder. */
 export const ASSETS = {
-  music: '/assets/christmas-music.mp3',
-  photoDamien: '/assets/damien.webp',
-  photoSaiyuki: '/assets/saiyuki.webp',
+  music: `${HOME_PATH}assets/christmas-music.mp3`,
+  photoDamien: `${HOME_PATH}assets/damien.webp`,
+  photoSaiyuki: `${HOME_PATH}assets/saiyuki.webp`,
 } as const;
 
 /** Key used to remember the language a visitor picked (shared with the 404 page and boot.js). */

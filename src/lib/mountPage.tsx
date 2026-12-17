@@ -13,4 +13,6 @@ export function mountPage(page: ReactNode): void {
   const app = <StrictMode>{page}</StrictMode>;
   if (root.firstElementChild) hydrateRoot(root, app);
   else createRoot(root).render(app);
+  // From now on, sections may fade in as they scroll into view (see .app-ready in base.css).
+  document.documentElement.classList.add('app-ready');
 }

@@ -45,9 +45,9 @@ for (const page of pages) {
   html = html.replace('<!--app-html-->', server[page.render]());
 
   // 2. CSS inlined
-  html = html.replace(/<link rel="stylesheet"[^>]*href="(\/assets\/[^"]+\.css)"[^>]*>/g, (_, href) => {
-    inlinedCss.add(href);
-    return `<style>${readFileSync(join(dist, href), 'utf8')}</style>`;
+  html = html.replace(/<link rel="stylesheet"[^>]*href="[^"]*?(\/assets\/[^"]+\.css)"[^>]*>/g, (_, file) => {
+    inlinedCss.add(file);
+    return `<style>${readFileSync(join(dist, file), 'utf8')}</style>`;
   });
 
   // 3. Analytics

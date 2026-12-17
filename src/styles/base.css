@@ -58,12 +58,13 @@ p{margin:0 0 1em}
 .btn-ghost:hover{background:rgba(251,246,238,.08);box-shadow:inset 0 0 0 1.5px rgba(251,246,238,.7)}
 .micro{font-size:.86rem;color:var(--muted);margin-top:14px}
 
-/* Gentle reveal on scroll (only with JavaScript, so nothing is ever hidden without it) */
-.js .reveal{opacity:0;transform:translateY(18px);transition:opacity .8s var(--ease), transform .8s var(--ease)}
-.js .reveal.in{opacity:1;transform:none}
-.js .reveal.d1{transition-delay:.08s}
-.js .reveal.d2{transition-delay:.16s}
-.js .reveal.d3{transition-delay:.24s}
+/* Gentle reveal on scroll. Only once the page script is running ("app-ready", set in
+   src/lib/mountPage.tsx): if the script ever failed to load, nothing would stay hidden. */
+.app-ready .reveal{opacity:0;transform:translateY(18px);transition:opacity .8s var(--ease), transform .8s var(--ease)}
+.app-ready .reveal.in{opacity:1;transform:none}
+.app-ready .reveal.d1{transition-delay:.08s}
+.app-ready .reveal.d2{transition-delay:.16s}
+.app-ready .reveal.d3{transition-delay:.24s}
 /* Hero: animated by CSS right away (no wait for the script), so the headline paints as early as possible */
 .js .hero .reveal{opacity:1;transform:none;transition:none;animation:heroIn .7s var(--ease) both}
 .js .hero .reveal.d1{animation-delay:.05s}.js .hero .reveal.d2{animation-delay:.1s}.js .hero .reveal.d3{animation-delay:.15s}

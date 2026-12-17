@@ -27,11 +27,14 @@ jobs:
           node-version: 22
           cache: npm
       - uses: actions/configure-pages@v5
+        id: pages
       - run: npm ci
       - run: npm run build
         env:
           # Set in Settings > Secrets and variables > Actions > Variables (leave empty to disable)
           VITE_UMAMI_WEBSITE_ID: ${{ vars.UMAMI_WEBSITE_ID }}
+          # "" with a custom domain, "/christmas-landing-page" on the github.io address
+          VITE_BASE_PATH: ${{ steps.pages.outputs.base_path }}
       - uses: actions/upload-pages-artifact@v5
         with:
           path: dist

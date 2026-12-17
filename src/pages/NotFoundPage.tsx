@@ -1,4 +1,4 @@
-import { LINKS } from '../config';
+import { HOME_PATH, LINKS } from '../config';
 import { Croissant, Holly, BrandName } from '../components/Decorations';
 import { Icon, IconSprite } from '../components/Icon';
 import { LanguageRow } from '../components/LanguageSwitcher';
@@ -8,7 +8,7 @@ import { I18nProvider, useI18n } from '../i18n/I18nProvider';
 function NotFoundContent() {
   const { language, rich } = useI18n();
   // Back to the sales page, in the language the visitor is reading.
-  const backLink = language === 'en' ? '/' : `/?lang=${language}`;
+  const backLink = language === 'en' ? HOME_PATH : `${HOME_PATH}?lang=${language}`;
 
   return (
     <>

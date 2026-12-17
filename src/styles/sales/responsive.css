@@ -151,7 +151,7 @@
 /* Users who prefer less motion */
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
-  .js .reveal{opacity:1;transform:none}
+  .app-ready .reveal{opacity:1;transform:none}
 }
 /* Windows high contrast mode */
 @media (forced-colors:active){
