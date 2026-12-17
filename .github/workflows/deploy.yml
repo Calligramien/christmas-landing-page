@@ -33,6 +33,8 @@ jobs:
         env:
           # Set in Settings > Secrets and variables > Actions > Variables (leave empty to disable)
           VITE_UMAMI_WEBSITE_ID: ${{ vars.UMAMI_WEBSITE_ID }}
+          # Full address of your self-hosted tracker script (empty = Umami Cloud)
+          VITE_UMAMI_SCRIPT_URL: ${{ vars.UMAMI_SCRIPT_URL }}
           # "" with a custom domain, "/christmas-landing-page" on the github.io address
           VITE_BASE_PATH: ${{ steps.pages.outputs.base_path }}
       - uses: actions/upload-pages-artifact@v5
