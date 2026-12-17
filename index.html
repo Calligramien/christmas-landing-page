@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en-GB" data-page="sales">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<!-- The Content Security Policy is written here at build time by scripts/prerender.mjs -->
+<!--csp-->
+<title>Christmas French Gift Voucher | Private Online French Lessons with a Native Teacher</title>
+<meta name="description" content="Give the gift of speaking French this Christmas: 4 private online lessons of 50 minutes with a native French teacher. 90 € instead of 100 € until 25 December. Valid for 12 months.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="author" content="Damien Gautier">
+<meta name="theme-color" content="#12203A">
+
+<!-- Social sharing preview (WhatsApp, Facebook, LinkedIn, Threads...) -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_GB">
+<meta property="og:site_name" content="Learn French with Damien">
+<meta property="og:title" content="Give the gift of speaking French this Christmas">
+<meta property="og:description" content="4 private online lessons with a native French teacher. 90 € instead of 100 € until 25 December. Valid for 12 months.">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Give the gift of speaking French this Christmas">
+<meta name="twitter:description" content="4 private online lessons with a native French teacher. 90 € instead of 100 € until 25 December.">
+
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+
+<!-- The two fonts needed to draw the first screen, requested straight away -->
+<link rel="preload" href="/fonts/gambetta.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/jakarta-latin.woff2" as="font" type="font/woff2" crossorigin>
+
+<!-- Structured data: helps Google understand the offer, the business and the FAQ -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Product",
+      "name": "Christmas French Gift Voucher: 1 month, 4 lessons of 50 minutes",
+      "description": "A gift voucher for one month of private online French lessons with a native teacher: 4 lessons of 50 minutes, valid for 12 months, with 10% off a second month.",
+      "brand": { "@type": "Brand", "name": "Learn French with Damien" },
+      "offers": {
+        "@type": "Offer",
+        "price": "90.00",
+        "priceCurrency": "EUR",
+        "priceValidUntil": "2026-12-25",
+        "availability": "https://schema.org/InStock",
+        "seller": { "@id": "https://www.learnfrenchwithdamien.com/#business" }
+      }
+    },
+    {
+      "@type": "EducationalOrganization",
+      "@id": "https://www.learnfrenchwithdamien.com/#business",
+      "name": "Learn French with Damien",
+      "url": "https://www.learnfrenchwithdamien.com",
+      "email": "contact@learnfrenchwithdamien.com",
+      "slogan": "Speak French. Without the fear.",
+      "founder": { "@type": "Person", "name": "Damien Gautier", "jobTitle": "Native French teacher" },
+      "sameAs": ["https://www.threads.com/@calligramien"]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        { "@type": "Question", "name": "Do they need to speak any French already?", "acceptedAnswer": { "@type": "Answer", "text": "Not at all. Complete beginners are very welcome. Lessons start in English, at a pace that suits them, and gradually bring in more French." } },
+        { "@type": "Question", "name": "How long is the voucher valid?", "acceptedAnswer": { "@type": "Answer", "text": "365 days from the date of purchase." } },
+        { "@type": "Question", "name": "When does the Christmas price end?", "acceptedAnswer": { "@type": "Answer", "text": "The 90 € price ends on 25 December at 23:59, Paris time. Vouchers bought before then keep their full 12 month validity." } }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<div id="root"><!--app-html--></div>
+<script type="module" src="/src/main.tsx"></script>
+</body>
+</html>

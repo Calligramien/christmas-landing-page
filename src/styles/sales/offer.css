@@ -1,0 +1,41 @@
+/* =========================================================
+   14. OFFER RECAP
+   ========================================================= */
+.offer{background:var(--cream)}
+.offer-box{max-width:780px;margin:0 auto;background:var(--paper);border-radius:26px;overflow:hidden;box-shadow:var(--shadow-lg);border:1px solid rgba(201,164,92,.45)}
+.offer-top{background:var(--navy);color:var(--ivory);padding:30px 36px;display:flex;justify-content:space-between;align-items:center;gap:12px 20px;flex-wrap:wrap}
+.offer-top h2{font-size:clamp(1.45rem,3vw,2rem)}
+.offer-top .ends{margin:0;font-size:.84rem;color:var(--gold-soft);font-weight:600}
+.offer-list{list-style:none;margin:0;padding:12px 36px}
+.offer-list li{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:16px 0;border-bottom:1px dashed var(--line);font-size:1rem}
+.offer-list li:last-child{border-bottom:0}
+.offer-list .item{display:flex;align-items:center;gap:12px}
+.offer-list .item .ico{width:20px;height:20px;color:var(--pine)}
+.offer-list .val{color:var(--muted);white-space:nowrap;font-size:.92rem}
+.offer-list .bonus{color:var(--bordeaux);font-weight:700}
+.offer-bottom{padding:26px 36px 34px;background:linear-gradient(180deg,var(--paper),var(--ivory));text-align:center}
+.offer-bottom .price{justify-content:center}
+.offer-bottom .price .now{color:var(--navy)}
+.offer-bottom .price .was{color:var(--muted)}
+.per-lesson{font-size:.92rem;color:var(--muted);margin:-8px 0 22px}
+
+/* Embedded checkout */
+.checkout{max-width:780px;margin:28px auto 0;background:var(--paper);border-radius:26px;border:1px solid rgba(201,164,92,.45);box-shadow:var(--shadow);padding:30px 30px 22px;scroll-margin-top:20px}
+.checkout:focus{outline:none}
+.checkout-head{text-align:center;margin-bottom:18px}
+.checkout-head h3{font-size:1.5rem;color:var(--navy);margin-bottom:6px}
+.checkout-head p{color:var(--muted);margin:0;font-size:.96rem}
+.checkout-frame{position:relative;min-height:800px;border-radius:16px;overflow:hidden;background:var(--ivory)}
+.checkout-frame iframe{position:relative;z-index:1;display:block;width:100%;min-height:800px;border:0;background:transparent}
+.checkout-loading{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;gap:12px;margin:0;color:var(--muted);font-size:.95rem}
+.spinner{width:20px;height:20px;border-radius:50%;border:2px solid var(--gold-soft);border-top-color:var(--bordeaux);animation:spin .9s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.checkout-fallback{display:none;position:absolute;inset:0;z-index:0;flex-direction:column;align-items:center;justify-content:center;gap:16px;padding:24px;text-align:center;background:var(--ivory)}
+.checkout-fallback p{margin:0;color:var(--muted);max-width:340px}
+.checkout.is-slow .checkout-fallback,.checkout.is-blocked .checkout-fallback{display:flex}
+.checkout.is-blocked iframe,.checkout.is-blocked .checkout-loading{display:none}
+.checkout.is-blocked .checkout-frame{min-height:280px}
+.checkout.is-blocked .checkout-alt{display:none}
+.checkout.is-slow .checkout-loading{display:none}
+.checkout-alt{text-align:center;font-size:.88rem;color:var(--muted);margin:16px 0 0}
+.checkout-alt a{color:var(--bordeaux);font-weight:600}

@@ -1,0 +1,79 @@
+/* =========================================================
+   2. BASE
+   ========================================================= */
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{
+  margin:0;font-family:var(--sans);font-size:17px;line-height:1.65;
+  color:var(--ink);background:var(--ivory);
+  -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;overflow-x:hidden;
+}
+img,svg{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.15;margin:0;letter-spacing:-.01em;text-wrap:balance}
+h1 em,h2 em{font-style:italic;font-weight:500;color:var(--gold)}
+p{margin:0 0 1em}
+.wrap{width:min(100% - 2*var(--gutter), var(--wrap));margin-inline:auto}
+.section{padding:clamp(64px,9vw,120px) 0}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.14em;
+  text-transform:uppercase;color:var(--bordeaux);margin-bottom:14px;
+}
+.section-head{max-width:740px;margin-bottom:clamp(32px,5vw,52px)}
+.section-head h2{font-size:clamp(1.85rem,3.6vw,2.8rem);color:var(--navy)}
+.section-head h2 em{color:var(--bordeaux)}
+.section-head p{margin-top:18px;color:var(--muted);font-size:1.06rem}
+.center{text-align:center;margin-inline:auto}
+.section-head .eyebrow,.about-text .eyebrow{color:var(--bordeaux);margin-top:0;font-size:.78rem}
+
+/* Accessibility helpers */
+.sr-only{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.skip-link{
+  position:absolute;left:16px;top:-60px;z-index:100;background:var(--gold);color:var(--navy);
+  padding:12px 18px;border-radius:10px;font-weight:700;text-decoration:none;transition:top .2s;
+}
+.skip-link:focus{top:16px}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:6px}
+
+/* Inline SVG icons (shared sprite) */
+.ico{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;flex:none}
+
+/* =========================================================
+   3. BUTTONS
+   ========================================================= */
+.btn{
+  position:relative;
+  display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;
+  font-family:var(--sans);font-weight:700;font-size:1.02rem;text-decoration:none;
+  padding:15px 30px;border-radius:999px;border:0;cursor:pointer;
+  background:var(--bordeaux);color:#fff;
+  box-shadow:0 10px 24px -10px rgba(142,31,47,.7), inset 0 0 0 1px rgba(255,255,255,.08);
+  transition:transform .25s var(--ease), box-shadow .25s var(--ease), background .25s var(--ease);
+}
+.btn:hover{transform:translateY(-2px);background:var(--bordeaux-dark);box-shadow:0 16px 30px -12px rgba(142,31,47,.8)}
+.btn:active{transform:translateY(0)}
+.btn .arrow{width:18px;height:18px;transition:transform .25s var(--ease)}
+.btn:hover .arrow{transform:translateX(4px)}
+.btn-ghost{background:transparent;color:var(--ivory);box-shadow:inset 0 0 0 1.5px rgba(251,246,238,.4)}
+.btn-ghost:hover{background:rgba(251,246,238,.08);box-shadow:inset 0 0 0 1.5px rgba(251,246,238,.7)}
+.micro{font-size:.86rem;color:var(--muted);margin-top:14px}
+
+/* Gentle reveal on scroll (only with JavaScript, so nothing is ever hidden without it) */
+.js .reveal{opacity:0;transform:translateY(18px);transition:opacity .8s var(--ease), transform .8s var(--ease)}
+.js .reveal.in{opacity:1;transform:none}
+.js .reveal.d1{transition-delay:.08s}
+.js .reveal.d2{transition-delay:.16s}
+.js .reveal.d3{transition-delay:.24s}
+/* Hero: animated by CSS right away (no wait for the script), so the headline paints as early as possible */
+.js .hero .reveal{opacity:1;transform:none;transition:none;animation:heroIn .7s var(--ease) both}
+.js .hero .reveal.d1{animation-delay:.05s}.js .hero .reveal.d2{animation-delay:.1s}.js .hero .reveal.d3{animation-delay:.15s}
+@keyframes heroIn{from{opacity:.01;transform:translateY(12px)}to{opacity:1;transform:none}}
+
+/* While a translation loads, the English page stays invisible for an instant (never more than 1.5 s). */
+html[data-i18n-pending] #root{visibility:hidden;animation:i18n-failsafe 0s 1.5s forwards}
+@keyframes i18n-failsafe{to{visibility:visible}}
+
+/* Performance: sections below the fold are only laid out when they come close to the screen */
+.trust,.section,.footer{content-visibility:auto;contain-intrinsic-size:auto 900px}
+.hero-lead,.section-head p,.final-lead{text-wrap:pretty}
+.nw{white-space:nowrap}

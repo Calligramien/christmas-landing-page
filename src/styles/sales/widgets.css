@@ -1,0 +1,41 @@
+/* =========================================================
+   17. STICKY CTA (phones and tablets)
+   ========================================================= */
+.sticky-cta{
+  position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:50;display:none;
+  align-items:center;justify-content:space-between;gap:12px;max-width:560px;margin-inline:auto;
+  background:rgba(18,32,58,.97);color:var(--ivory);padding:9px 9px 9px 30px;border-radius:999px;
+  box-shadow:var(--shadow-lg);transform:translateY(160%);transition:transform .4s var(--ease);
+}
+.sticky-cta.show{transform:translateY(0)}
+.sticky-cta .s-price{margin:0;font-size:.88rem;line-height:1.25}
+.sticky-cta .s-price b{font-family:var(--serif);font-size:1.15rem}
+.sticky-cta .s-price s{opacity:.6;margin-left:4px}
+.sticky-cta .btn{padding:12px 20px;min-height:46px;font-size:.92rem}
+
+/* =========================================================
+   17b. MUSIC TOGGLE
+   ========================================================= */
+.music-toggle{
+  position:fixed;left:18px;bottom:calc(18px + env(safe-area-inset-bottom));z-index:60;
+  display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;padding:0;
+  border-radius:999px;border:1px solid rgba(201,164,92,.55);cursor:pointer;
+  background:rgba(18,32,58,.92);color:var(--gold-soft);font-family:var(--sans);font-size:.82rem;font-weight:600;
+  box-shadow:var(--shadow);transition:transform .25s var(--ease), background .25s;
+  -webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);
+}
+.music-toggle:hover{transform:translateY(-2px);background:rgba(27,45,80,.96)}
+.m-label{ /* tooltip, shown on hover or keyboard focus only */
+  position:absolute;left:calc(100% + 10px);top:50%;transform:translateY(-50%) translateX(-4px);white-space:nowrap;
+  background:var(--navy);color:var(--ivory);padding:6px 12px;border-radius:999px;font-size:.78rem;
+  opacity:0;pointer-events:none;transition:opacity .2s, transform .2s;box-shadow:var(--shadow);
+}
+.music-toggle:hover .m-label,.music-toggle:focus-visible .m-label{opacity:1;transform:translateY(-50%)}
+.music-toggle .ico{width:20px;height:20px}
+.m-bars{display:none;align-items:flex-end;gap:3px;height:16px;width:20px;justify-content:center}
+.m-bars i{display:block;width:3px;height:100%;background:var(--gold);border-radius:2px;transform-origin:bottom;animation:eq 1s ease-in-out infinite}
+.m-bars i:nth-child(2){animation-delay:-.35s}.m-bars i:nth-child(3){animation-delay:-.7s}
+@keyframes eq{0%,100%{transform:scaleY(.3)}50%{transform:scaleY(1)}}
+.music-toggle[aria-pressed="true"] .m-note{display:none}
+.music-toggle[aria-pressed="true"] .m-bars{display:inline-flex}
+.music-toggle[aria-pressed="true"]{border-color:var(--gold)}

@@ -1,0 +1,5 @@
+/* Styles of the 404 page: the shared basics plus its own layout. */
+@import './fonts.css';
+@import './tokens.css';
+@import './base.css';
+@import './not-found.css';

@@ -1,0 +1,62 @@
+/* =========================================================
+   1. DESIGN TOKENS (change the whole look from here)
+   ========================================================= */
+:root{
+  --ivory:#FBF6EE;
+  --cream:#F3EADB;
+  --paper:#FFFDF9;
+  --navy:#12203A;
+  --navy-2:#1B2D50;
+  --night:#0C172D;
+  --bordeaux:#8E1F2F;
+  --bordeaux-dark:#6F1624;
+  --pine:#2E5B4E;
+  --gold:#C9A45C;
+  --gold-text:#8A6A2A;      /* darker gold, readable on light backgrounds */
+  --gold-soft:#E6D3A8;
+  --ink:#1D1D22;
+  --muted:#565B68;          /* 6.3:1 contrast on ivory */
+  --line:rgba(18,32,58,.12);
+
+  --serif:"Gambetta", "Lora", Georgia, "Times New Roman", serif;
+  --sans:"Plus Jakarta Sans", "Manrope", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+
+  --radius:18px;
+  --radius-sm:12px;
+  --shadow:0 10px 30px -12px rgba(18,32,58,.25);
+  --shadow-lg:0 24px 60px -20px rgba(18,32,58,.45);
+  --ease:cubic-bezier(.22,.61,.36,1);
+  --wrap:1160px;
+  --gutter:clamp(18px,4vw,40px);
+}
+
+/* =========================================================
+   LANGUAGE SPECIFIC TYPOGRAPHY
+   ========================================================= */
+/* Chinese, Japanese, Korean: system fonts (no extra download), no fake italics, natural line breaks */
+:lang(zh-Hans){--sans:"Plus Jakarta Sans","LXGW WenKai","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;--serif:"Gambetta","LXGW WenKai","Songti SC",serif}
+:lang(zh-Hant){--sans:"Plus Jakarta Sans","LXGW WenKai TC","PingFang TC","Microsoft JhengHei",sans-serif;--serif:"Gambetta","LXGW WenKai TC","Songti TC",serif}
+:lang(ja){--sans:"Plus Jakarta Sans","Zen Maru Gothic","Hiragino Sans","Yu Gothic","Meiryo",sans-serif;--serif:"Gambetta","Kiwi Maru","Hiragino Mincho ProN","Yu Mincho",serif}
+:lang(ru) .hero h1,:lang(uk) .hero h1{font-size:clamp(1.9rem,3.2vw,3rem);line-height:1.18}
+:lang(ru) .v-title,:lang(uk) .v-title{font-size:5.2cqw}
+:lang(ko){--sans:"Plus Jakarta Sans","Gowun Dodum","Apple SD Gothic Neo","Malgun Gothic",sans-serif;--serif:"Gambetta","Gowun Batang","AppleMyungjo",serif}
+/* weights that really exist in these fonts (no blurry fake bold) */
+:lang(ja) h1,:lang(ja) h2,:lang(ja) h3,:lang(ja) .v-title,:lang(ja) .price .now{font-weight:500}
+:lang(ko) h1,:lang(ko) h2,:lang(ko) h3,:lang(ko) .v-title{font-weight:700}
+:lang(ja) .hero h1{font-size:clamp(1.9rem,3.6vw,3.2rem)}
+.nw{white-space:nowrap}
+@media (min-width:400px){:lang(zh-Hans) h1 em,:lang(zh-Hant) h1 em,:lang(zh-Hans) h2 em,:lang(zh-Hant) h2 em{white-space:nowrap}}
+@media (min-width:400px){:lang(ja) h1 em{white-space:nowrap}}
+:lang(zh-Hans) .hero h1,:lang(zh-Hant) .hero h1,:lang(ko) .hero h1{font-size:clamp(2rem,4.2vw,3.5rem)}
+:lang(zh-Hans) body,:lang(zh-Hant) body,:lang(ja) body,:lang(ko) body{line-height:1.8}
+:lang(zh-Hans) h1,:lang(zh-Hant) h1,:lang(ja) h1,:lang(ko) h1{letter-spacing:.02em}
+/* emoji always in colour, whatever the language font */
+.icon,.badge > span[aria-hidden],.facts span[aria-hidden],.tip > span[aria-hidden],.ends span[aria-hidden]{font-family:"Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif}
+:lang(zh-Hans) em,:lang(zh-Hant) em,:lang(ja) em,:lang(ko) em,
+:lang(zh-Hans) .v-script,:lang(zh-Hant) .v-script,:lang(ja) .v-script,:lang(ko) .v-script{font-style:normal}
+:lang(zh-Hans) body,:lang(zh-Hant) body,:lang(ja) body{line-break:strict;letter-spacing:.01em}
+:lang(ko) body{word-break:keep-all}
+@media (min-width:700px){:lang(ja) h1,:lang(ja) h2,:lang(ja) h3{word-break:auto-phrase}}
+:lang(zh-Hans) .eyebrow,:lang(zh-Hant) .eyebrow,:lang(ja) .eyebrow,:lang(ko) .eyebrow{letter-spacing:.08em}
+:lang(zh-Hans) h1,:lang(zh-Hant) h1,:lang(ja) h1,:lang(ko) h1{line-height:1.3}
+

@@ -1,0 +1,55 @@
+/* =========================================================
+   5. HERO
+   ========================================================= */
+.hero{
+  position:relative;overflow:hidden;color:var(--ivory);
+  background:
+    radial-gradient(900px 500px at 85% 20%, rgba(201,164,92,.16), transparent 60%),
+    radial-gradient(700px 500px at 0% 100%, rgba(142,31,47,.35), transparent 60%),
+    linear-gradient(160deg, var(--navy) 0%, var(--night) 100%);
+  padding:clamp(112px,13vw,160px) 0 clamp(72px,9vw,110px);
+}
+.hero::before{ /* starry night, pure CSS */
+  content:"";position:absolute;inset:0;pointer-events:none;opacity:.55;
+  background-image:
+    radial-gradient(1.5px 1.5px at 12% 18%, #fff 50%, transparent 51%),
+    radial-gradient(1px 1px at 28% 72%, #fff 50%, transparent 51%),
+    radial-gradient(1.5px 1.5px at 46% 30%, var(--gold-soft) 50%, transparent 51%),
+    radial-gradient(1px 1px at 63% 82%, #fff 50%, transparent 51%),
+    radial-gradient(1.5px 1.5px at 78% 12%, #fff 50%, transparent 51%),
+    radial-gradient(1px 1px at 91% 58%, var(--gold-soft) 50%, transparent 51%),
+    radial-gradient(1px 1px at 6% 88%, #fff 50%, transparent 51%),
+    radial-gradient(1.5px 1.5px at 54% 6%, #fff 50%, transparent 51%);
+}
+.hero::after{ /* thin tricolour thread */
+  content:"";position:absolute;left:0;right:0;bottom:0;height:4px;
+  background:linear-gradient(90deg, var(--navy-2) 0 33.3%, var(--ivory) 33.3% 66.6%, var(--bordeaux) 66.6% 100%);
+}
+.hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(32px,5vw,64px);align-items:center}
+.hero .eyebrow{color:var(--gold)}
+.hero h1{font-size:clamp(2.1rem,5vw,4rem);color:var(--ivory)}
+.hero .lead{font-size:clamp(1.02rem,1.4vw,1.14rem);color:rgba(251,246,238,.85);max-width:580px;margin:22px 0 26px}
+
+.price{display:flex;align-items:baseline;flex-wrap:wrap;gap:10px 14px;margin-bottom:22px}
+.price .now{font-family:var(--serif);font-size:clamp(2.4rem,4vw,3rem);font-weight:600;line-height:1;color:var(--ivory)}
+.price .was{font-size:1.25rem;color:rgba(251,246,238,.6);text-decoration:line-through;text-decoration-color:var(--bordeaux);text-decoration-thickness:2px}
+.price .save{font-size:.8rem;font-weight:700;letter-spacing:.03em;color:var(--navy);background:var(--gold);padding:6px 12px;border-radius:999px}
+
+.chips{display:flex;flex-wrap:wrap;gap:10px;list-style:none;padding:0;margin:0 0 30px}
+.chips li{
+  display:inline-flex;align-items:center;gap:8px;
+  font-size:.88rem;font-weight:500;padding:8px 14px;border-radius:999px;
+  background:rgba(251,246,238,.07);border:1px solid rgba(251,246,238,.16);
+}
+.chips .ico{width:14px;height:14px;color:var(--gold)}
+
+.countdown-label{font-size:.8rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--gold-soft);margin-bottom:10px}
+.countdown{display:flex;gap:10px;margin-bottom:8px}
+.cd-unit{min-width:76px;text-align:center;padding:12px 8px 10px;border-radius:var(--radius-sm);background:rgba(251,246,238,.06);border:1px solid rgba(201,164,92,.32)}
+.cd-num{display:block;font-family:var(--serif);font-size:2rem;font-weight:600;line-height:1;font-variant-numeric:tabular-nums}
+.cd-txt{display:block;font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;color:rgba(251,246,238,.68);margin-top:6px}
+.countdown-note{font-size:.84rem;color:rgba(251,246,238,.7);margin:0 0 28px}
+
+.hero-ctas{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+.hero .micro{color:rgba(251,246,238,.7)}
+

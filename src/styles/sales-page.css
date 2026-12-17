@@ -1,0 +1,13 @@
+/* Styles of the sales page, in the order of the page. */
+@import './fonts.css';
+@import './tokens.css';
+@import './base.css';
+@import './sales/topbar.css';
+@import './sales/hero.css';
+@import './sales/voucher-card.css';
+@import './sales/sections.css';
+@import './sales/offer.css';
+@import './sales/faq-final-footer.css';
+@import './sales/widgets.css';
+@import './sales/effects.css';
+@import './sales/responsive.css';

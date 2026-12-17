@@ -1,0 +1,26 @@
+{
+  "name": "christmas-gift-voucher",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Christmas French gift voucher landing page for Learn French with Damien",
+  "scripts": {
+    "dev": "vite",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "build": "npm run typecheck && vite build && vite build --ssr src/entry-server.tsx --outDir dist-ssr && node scripts/prerender.mjs",
+    "preview": "vite preview --port 4173"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.29.20",
+    "@preact/preset-vite": "^2.10.6",
+    "@types/node": "^24.0.0",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "preact-render-to-string": "^6.8.4",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.4"
+  },
+  "dependencies": {
+    "preact": "^11.3.0"
+  }
+}
