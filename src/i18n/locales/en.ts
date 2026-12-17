@@ -17,8 +17,10 @@ export const en = {
   badge: "Christmas offer · ends 25 Dec",
   lang_label: "Change language",
   hero_eyebrow: "Christmas French Gift Voucher",
-  hero_h1: "This Christmas, give the gift of <em>speaking French</em>, without the fear.",
-  hero_lead: "One month of private online lessons with a native French teacher. Four relaxed lessons, 50 minutes each, free from judgement and built entirely around the person you love: their level, their goals, their pace.",
+  hero_h1:
+    "This Christmas, give the gift of <em>speaking French</em>, without the fear.",
+  hero_lead:
+    "One month of private online lessons with a native French teacher. Four relaxed lessons, 50 minutes each, free from judgement and built entirely around the person you love: their level, their goals, their pace.",
   price_now_promo: "<sr>Christmas price: </sr>90\u00a0€",
   price_now_after: "<sr>Price: </sr>100\u00a0€",
   price_was: "<sr>usual price </sr>100\u00a0€",
@@ -33,25 +35,29 @@ export const en = {
   cd_hours: "Hours",
   cd_min: "Minutes",
   cd_sec: "Seconds",
-  cd_note_hero: "The Christmas price ends on 25 December at 23:59 (Paris time).",
-  cd_expired: "The Christmas price has now ended, but the gift voucher is still available.",
+  cd_note_hero:
+    "The Christmas price ends on 25 December at 23:59 (Paris time).",
+  cd_expired:
+    "The Christmas price has now ended, but the gift voucher is still available.",
   cta_give: "Give this voucher",
   cta_how: "How it works",
   micro_hero: "Secure checkout · Delivered by email, ready to forward or print",
-  stage_aria: "Illustration of the gift voucher: one month of French, four lessons of 50 minutes, valid for 12 months, wrapped with a red ribbon, next to a small Eiffel Tower, a Paris stamp and a croissant.",
+  stage_aria:
+    "Illustration of the gift voucher: one month of French, four lessons of 50 minutes, valid for 12 months, wrapped with a red ribbon, next to a small Eiffel Tower, a Paris stamp and a croissant.",
   v_kicker: "Gift voucher · <fr>Noël</fr> 2026",
   v_title: "One month of French",
   v_tag: "Christmas price: <b>90\u00a0€</b>",
   hint_fine: "Go on, pick it up and give it a throw.",
-  hint_touch: "Tap the voucher.",
   trust_aria: "Highlights",
   trust1: "Hundreds of hours teaching online",
   trust2: "Dozens and dozens of students worldwide",
   trust3: "Private lessons, 100% online",
   trust4: "Native teacher based in Provence",
   why_eyebrow: "Why give French lessons",
-  why_h2: "Most presents are forgotten by February. <em>A new language stays.</em>",
-  why_p: "Think about the gifts you've received over the years. How many can you still name? The ones that stay with us are the ones that changed something: a trip, a skill, that quiet feeling of \"I can actually do this\". That's what this voucher gives.",
+  why_h2:
+    "Most presents are forgotten by February. <em>A new language stays.</em>",
+  why_p:
+    "Think about the gifts you've received over the years. How many can you still name? The ones that stay with us are the ones that changed something: a trip, a skill, that quiet feeling of \"I can actually do this\". That's what this voucher gives.",
   compare_caption: "Another gadget compared with French lessons",
   th1: "Another gadget",
   th2: "French lessons",
@@ -64,36 +70,51 @@ export const en = {
   c4a: "Forgotten by spring",
   c4b: "Useful on their very next trip to France",
   grow_h: "A gift that grows",
-  grow_p: "Each lesson builds on the last. By the end of the month, they'll be saying things in French they simply couldn't say at Christmas.",
+  grow_p:
+    "Each lesson builds on the last. By the end of the month, they'll be saying things in French they simply couldn't say at Christmas.",
   personal_h: "A truly personal gift",
-  personal_p: "No textbook, no generic course. Every lesson is shaped around who they are, what they enjoy talking about and where they want to go.",
+  personal_p:
+    "No textbook, no generic course. Every lesson is shaped around who they are, what they enjoy talking about and where they want to go.",
   story_h: "A gift with a story",
-  story_p: "The trip to Paris they keep mentioning. The family in Lyon. That French film they'd love to watch without subtitles. You're giving them the first step towards it.",
+  story_p:
+    "The trip to Paris they keep mentioning. The family in Lyon. That French film they'd love to watch without subtitles. You're giving them the first step towards it.",
   who_eyebrow: "Who it's for",
-  who_h2: "Wherever they're starting from, <em>this is a gentle place to begin.</em>",
+  who_h2:
+    "Wherever they're starting from, <em>this is a gentle place to begin.</em>",
   who1_h: "Starting from zero",
-  who1_p: "Never learnt any French, or only know \"bonjour\" and \"croissant\"? Perfect. We begin in English, at a calm pace, and start speaking from the very first lesson.",
+  who1_p:
+    'Never learnt any French, or only know "bonjour" and "croissant"? Perfect. We begin in English, at a calm pace, and start speaking from the very first lesson.',
   who2_h: "They understand, but freeze",
-  who2_p: "They follow more than they let on, but the moment they need to speak, the words won't come. This is exactly what my lessons are built for.",
+  who2_p:
+    "They follow more than they let on, but the moment they need to speak, the words won't come. This is exactly what my lessons are built for.",
   who3_h: "Travel and everyday life",
-  who3_p: "Ordering at a restaurant, chatting with the neighbours, asking for directions and actually understanding the answer. Real French for real moments.",
+  who3_p:
+    "Ordering at a restaurant, chatting with the neighbours, asking for directions and actually understanding the answer. Real French for real moments.",
   who4_h: "Coming back to French",
-  who4_p: "School French, a long break, a bit rusty? We dust it off together, without the stress, and rebuild the confidence that faded over the years.",
+  who4_p:
+    "School French, a long break, a bit rusty? We dust it off together, without the stress, and rebuild the confidence that faded over the years.",
   who5_h: "French for work",
-  who5_p: "Meetings, emails, presentations, working with French clients and colleagues. Business French taught by someone who has worked in marketing and international trade.",
+  who5_p:
+    "Meetings, emails, presentations, working with French clients and colleagues. Business French taught by someone who has worked in marketing and international trade.",
   who6_h: "Settling in France",
-  who6_p: "A move, a new home, a new life. From the bakery to the town hall, they'll learn to feel at ease in everyday French situations.",
-  who_note: "Lessons are for <b>adults</b>, in private sessions. The only requirement: feeling comfortable speaking <b>English</b>.",
+  who6_p:
+    "A move, a new home, a new life. From the bakery to the town hall, they'll learn to feel at ease in everyday French situations.",
+  who_note:
+    "Lessons are for <b>adults</b>, in private sessions. The only requirement: feeling comfortable speaking <b>English</b>.",
   alt_damien: "Damien, native French teacher, smiling",
   pol1: "Damien<detail>Your teacher</detail>",
   alt_saiyuki: "Saiyuki, Damien's Shiba Inu, lying on a bed",
   pol2: "Saiyuki<detail>Chief Pawdagogical Officer</detail>",
   about_eyebrow: "Your teacher",
   about_h2: "Hi, I'm Damien.",
-  about_p1: "I'm a native French teacher based in Provence. Over hundreds of hours of online lessons, I've helped dozens and dozens of adult learners from every corner of the world find their voice in French.",
-  about_p2: "Along the way, I studied French literature, built a career in marketing in Paris, and spent several years in Beijing and Shanghai working on international projects for major brands. So whether it's ordering a coffee, chatting with the neighbours or leading a meeting with French clients, I teach the French you actually need, because I know every one of those situations from experience.",
-  about_p3: "I also know what it feels like to be on the other side of the table. I had language teachers who mocked, rushed and corrected people in front of everyone. So my lessons are built on the opposite: patience, warmth and real French, the way people actually speak it. We talk from day one, we laugh, we make mistakes, and I always find something to celebrate in your progress.",
-  about_p4: "And yes, Saiyuki, my Shiba Inu, sometimes sits in. He doesn't say much, but students love him.",
+  about_p1:
+    "I'm a native French teacher based in Provence. Over hundreds of hours of online lessons, I've helped dozens and dozens of adult learners from every corner of the world find their voice in French.",
+  about_p2:
+    "Along the way, I studied French literature, built a career in marketing in Paris, and spent several years in Beijing and Shanghai working on international projects for major brands. So whether it's ordering a coffee, chatting with the neighbours or leading a meeting with French clients, I teach the French you actually need, because I know every one of those situations from experience.",
+  about_p3:
+    "I also know what it feels like to be on the other side of the table. I had language teachers who mocked, rushed and corrected people in front of everyone. So my lessons are built on the opposite: patience, warmth and real French, the way people actually speak it. We talk from day one, we laugh, we make mistakes, and I always find something to celebrate in your progress.",
+  about_p4:
+    "And yes, Saiyuki, my Shiba Inu, sometimes sits in. He doesn't say much, but students love him.",
   facts_aria: "Background",
   fact1: "French literature background",
   fact2: "Marketing experience in Paris",
@@ -101,7 +122,8 @@ export const en = {
   fact4: "Lived in Beijing and Shanghai",
   fact5: "Business French",
   how_h2: "Simple to give. <em>Easy to use.</em>",
-  how_p: "No admin, no complicated setup. It takes a couple of minutes to give, and they can start whenever it suits them.",
+  how_p:
+    "No admin, no complicated setup. It takes a couple of minutes to give, and they can start whenever it suits them.",
   s1_h: "Choose the voucher",
   s1_p: "Click the button and check out securely, right here on this page. It only takes a couple of minutes.",
   s2_h: "Receive the gift code",
@@ -136,12 +158,15 @@ export const en = {
   per_lesson: "That's 22.50\u00a0€ per lesson instead of 25\u00a0€.",
   micro_offer: "Secure checkout · Delivered by email · Valid for 365 days",
   checkout_h: "Secure checkout",
-  checkout_p: "Pay securely without leaving this page. Your voucher code arrives straight away by email.",
+  checkout_p:
+    "Pay securely without leaving this page. Your voucher code arrives straight away by email.",
   checkout_loading: "Loading the secure checkout",
-  fallback_p: "The checkout is taking a little longer than usual to appear here.",
+  fallback_p:
+    "The checkout is taking a little longer than usual to appear here.",
   fallback_btn: "Open the secure checkout",
   iframe_title: "Secure checkout for the Christmas French gift voucher",
-  checkout_alt: "Prefer to pay on a separate page? <checkout>Open the secure checkout in a new tab<sr> (opens in a new tab)</sr></checkout>",
+  checkout_alt:
+    "Prefer to pay on a separate page? <checkout>Open the secure checkout in a new tab<sr> (opens in a new tab)</sr></checkout>",
   faq_eyebrow: "FAQ",
   faq_h2: "Questions? <em>Here are the answers.</em>",
   q1: "Do they need to speak any French already?",
@@ -165,8 +190,10 @@ export const en = {
   q10: "Do you teach children?",
   a10: "No, I work exclusively with adults, in private lessons. Teaching children requires a different approach, and I prefer to focus on what I do best.",
   final_h2: "Give them the words <em>this Christmas.</em>",
-  final_lead: "Four lessons, a whole year to enjoy them, and a teacher who'll make every single one feel like a safe place to speak.",
-  final_note: "90\u00a0€ instead of 100\u00a0€ until 25 December, 23:59 (Paris time).",
+  final_lead:
+    "Four lessons, a whole year to enjoy them, and a teacher who'll make every single one feel like a safe place to speak.",
+  final_note:
+    "90\u00a0€ instead of 100\u00a0€ until 25 December, 23:59 (Paris time).",
   final_micro: "Questions first? Write to me at <email/>",
   footer_tagline: "Speak French. Without the fear.",
   nav_footer: "Footer",
@@ -176,21 +203,24 @@ export const en = {
   f_privacy: "Privacy",
   f_legal: "Legal notice",
   lang_group: "Language",
-  f_music: "Music: \"We Wish You A Merry Christmas\" by NastelBom, via Pixabay",
+  f_music: 'Music: "We Wish You A Merry Christmas" by NastelBom, via Pixabay',
   m_aria_play: "Play Christmas music",
   m_label: "Christmas music",
   s_promo: "<b>90\u00a0€</b><s>100\u00a0€</s><br/>Ends 25 Dec",
   s_after: "<b>100\u00a0€</b><br/>Gift voucher",
   s_btn: "Give it",
-  meta_title: "Christmas French Gift Voucher | Private Online French Lessons with a Native Teacher",
-  meta_desc: "Give the gift of speaking French this Christmas: 4 private online lessons of 50 minutes with a native French teacher. 90\u00a0€ instead of 100\u00a0€ until 25 December. Valid for 12 months.",
+  meta_title:
+    "Christmas French Gift Voucher | Private Online French Lessons with a Native Teacher",
+  meta_desc:
+    "Give the gift of speaking French this Christmas: 4 private online lessons of 50 minutes with a native French teacher. 90\u00a0€ instead of 100\u00a0€ until 25 December. Valid for 12 months.",
   m_label_on: "Pause music",
   m_aria_pause: "Pause Christmas music",
   // 404 page
   nf_title: "Page not found",
   nf_eyebrow: "Error 404",
   nf_h1: "Oops, this page got lost in the Paris métro.",
-  nf_lead: "The link may have a typo, or the page has moved. No worries, even Parisians get lost sometimes. Here's the way back:",
+  nf_lead:
+    "The link may have a typo, or the page has moved. No worries, even Parisians get lost sometimes. Here's the way back:",
   nf_back: "Back to the Christmas voucher",
   nf_site: "Visit my website",
   nf_caption: "Even the croissant took a wrong turn.",

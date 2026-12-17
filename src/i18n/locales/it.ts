@@ -1,5 +1,5 @@
 /** Italian translation. Same keys as en.ts, written natively rather than translated word for word. */
-import type { Messages } from '../types';
+import type { Messages } from "../types";
 
 export const it: Messages = {
   skip: "Vai all'offerta",
@@ -7,8 +7,10 @@ export const it: Messages = {
   badge: "Offerta di Natale · fino al 25 dicembre",
   lang_label: "Cambia lingua",
   hero_eyebrow: "Buono regalo di Natale",
-  hero_h1: "Questo Natale, regala il piacere di <em>parlare francese</em>, senza imbarazzo.",
-  hero_lead: "Un mese di lezioni private online con un insegnante madrelingua: quattro incontri da 50 minuti, in un clima sereno e accogliente, pensati su misura per la persona a cui lo regali. Il suo livello, i suoi obiettivi, i suoi tempi.",
+  hero_h1:
+    "Questo Natale, regala il piacere di <em>parlare francese</em>, senza imbarazzo.",
+  hero_lead:
+    "Un mese di lezioni private online con un insegnante madrelingua: quattro incontri da 50 minuti, in un clima sereno e accogliente, pensati su misura per la persona a cui lo regali. Il suo livello, i suoi obiettivi, i suoi tempi.",
   price_now_promo: "<sr>Prezzo di Natale: </sr>90\u00a0€",
   price_now_after: "<sr>Prezzo: </sr>100\u00a0€",
   price_was: "<sr>invece di </sr>100\u00a0€",
@@ -23,25 +25,30 @@ export const it: Messages = {
   cd_hours: "Ore",
   cd_min: "Minuti",
   cd_sec: "Secondi",
-  cd_note_hero: "Offerta valida fino al 25 dicembre alle 23:59 (ora di Parigi).",
-  cd_expired: "L'offerta di Natale è terminata, ma il buono regalo è ancora disponibile.",
+  cd_note_hero:
+    "Offerta valida fino al 25 dicembre alle 23:59 (ora di Parigi).",
+  cd_expired:
+    "L'offerta di Natale è terminata, ma il buono regalo è ancora disponibile.",
   cta_give: "Regala questo buono",
   cta_how: "Come funziona",
   micro_hero: "Pagamento sicuro · Ti arriva via email, da inoltrare o stampare",
-  stage_aria: "Illustrazione del buono regalo: un mese di francese, quattro lezioni da 50 minuti, valido un anno, con un nastro rosso, una piccola Torre Eiffel, un francobollo di Parigi e un croissant.",
+  stage_aria:
+    "Illustrazione del buono regalo: un mese di francese, quattro lezioni da 50 minuti, valido un anno, con un nastro rosso, una piccola Torre Eiffel, un francobollo di Parigi e un croissant.",
   v_kicker: "Buono regalo · <fr>Noël</fr> 2026",
   v_title: "Un mese di francese",
   v_tag: "Prezzo di Natale: <b>90\u00a0€</b>",
   hint_fine: "Prova ad afferrarlo e a lanciarlo.",
-  hint_touch: "Tocca il buono e vedrai.",
+
   trust_aria: "In evidenza",
   trust1: "Centinaia di ore di lezioni online",
   trust2: "Decine e decine di studenti in tutto il mondo",
   trust3: "Lezioni private, 100% online",
   trust4: "Insegnante madrelingua, vive in Provenza",
   why_eyebrow: "Perché regalare lezioni di francese",
-  why_h2: "A febbraio quasi tutti i regali sono già dimenticati. <em>Una lingua, invece, resta.</em>",
-  why_p: "Ripensa ai regali ricevuti negli ultimi anni. Quali hanno davvero lasciato il segno? Di solito quelli che hanno cambiato qualcosa: un viaggio, una cosa nuova imparata, quel piccolo clic che ti fa pensare «però, ce la faccio». È esattamente quello che offre questo buono.",
+  why_h2:
+    "A febbraio quasi tutti i regali sono già dimenticati. <em>Una lingua, invece, resta.</em>",
+  why_p:
+    "Ripensa ai regali ricevuti negli ultimi anni. Quali hanno davvero lasciato il segno? Di solito quelli che hanno cambiato qualcosa: un viaggio, una cosa nuova imparata, quel piccolo clic che ti fa pensare «però, ce la faccio». È esattamente quello che offre questo buono.",
   compare_caption: "L'ennesimo oggetto a confronto con le lezioni di francese",
   th1: "L'ennesimo oggetto",
   th2: "Lezioni di francese",
@@ -54,36 +61,51 @@ export const it: Messages = {
   c4a: "Dimenticato a primavera",
   c4b: "Utili già al prossimo viaggio in Francia",
   grow_h: "Un regalo che acquista valore",
-  grow_p: "Ogni lezione si appoggia sulla precedente. Dopo un mese, avrà il coraggio di dire in francese cose che a Natale non avrebbe nemmeno provato a dire.",
+  grow_p:
+    "Ogni lezione si appoggia sulla precedente. Dopo un mese, avrà il coraggio di dire in francese cose che a Natale non avrebbe nemmeno provato a dire.",
   personal_h: "Un regalo davvero personale",
-  personal_p: "Niente libro di testo, niente programma già fatto. Ogni lezione nasce intorno a quella persona: il suo carattere, le sue passioni, quello che vuole raggiungere.",
+  personal_p:
+    "Niente libro di testo, niente programma già fatto. Ogni lezione nasce intorno a quella persona: il suo carattere, le sue passioni, quello che vuole raggiungere.",
   story_h: "Un regalo che ha un senso",
-  story_p: "Il viaggio a Parigi di cui parla da anni. I parenti che vivono a Lione. Quel film francese che sogna di vedere in lingua originale. Gli regali il primo passo.",
+  story_p:
+    "Il viaggio a Parigi di cui parla da anni. I parenti che vivono a Lione. Quel film francese che sogna di vedere in lingua originale. Gli regali il primo passo.",
   who_eyebrow: "Per chi è",
-  who_h2: "Da zero o con un francese un po' arrugginito, <em>chiunque può iniziare con calma.</em>",
+  who_h2:
+    "Da zero o con un francese un po' arrugginito, <em>chiunque può iniziare con calma.</em>",
   who1_h: "Partire da zero",
-  who1_p: "Mai studiato francese, o ricorda solo «bonjour» e «croissant»? Perfetto. Si parte in inglese, con calma, e si parla fin dalla prima lezione.",
+  who1_p:
+    "Mai studiato francese, o ricorda solo «bonjour» e «croissant»? Perfetto. Si parte in inglese, con calma, e si parla fin dalla prima lezione.",
   who2_h: "Capire, ma bloccarsi a parlare",
-  who2_p: "Capisce molto più di quanto lasci vedere, ma quando tocca a lui parlare, non esce nulla. Ho creato le mie lezioni proprio per questo.",
+  who2_p:
+    "Capisce molto più di quanto lasci vedere, ma quando tocca a lui parlare, non esce nulla. Ho creato le mie lezioni proprio per questo.",
   who3_h: "Viaggi e vita di tutti i giorni",
-  who3_p: "Ordinare al ristorante, chiacchierare con i vicini, chiedere una strada e capire la risposta. Francese vero, per situazioni vere.",
+  who3_p:
+    "Ordinare al ristorante, chiacchierare con i vicini, chiedere una strada e capire la risposta. Francese vero, per situazioni vere.",
   who4_h: "Riprendere il francese",
-  who4_p: "Il francese del liceo, anni senza praticarlo, un po' di ruggine? Lo rispolveriamo insieme, senza pressioni, e la sicurezza torna da sola.",
+  who4_p:
+    "Il francese del liceo, anni senza praticarlo, un po' di ruggine? Lo rispolveriamo insieme, senza pressioni, e la sicurezza torna da sola.",
   who5_h: "Francese per il lavoro",
-  who5_p: "Riunioni, email, presentazioni, clienti o colleghi francofoni. Francese professionale insegnato da chi ha lavorato nel marketing e nel commercio internazionale.",
+  who5_p:
+    "Riunioni, email, presentazioni, clienti o colleghi francofoni. Francese professionale insegnato da chi ha lavorato nel marketing e nel commercio internazionale.",
   who6_h: "Trasferirsi in Francia",
-  who6_p: "Un trasloco, una vita nuova. Dalla boulangerie al municipio, imparerà a cavarsela con disinvoltura ogni giorno.",
-  who_note: "Le lezioni sono per <b>adulti</b>, individuali. Unico requisito: cavarsela bene in <b>inglese</b>.",
+  who6_p:
+    "Un trasloco, una vita nuova. Dalla boulangerie al municipio, imparerà a cavarsela con disinvoltura ogni giorno.",
+  who_note:
+    "Le lezioni sono per <b>adulti</b>, individuali. Unico requisito: cavarsela bene in <b>inglese</b>.",
   alt_damien: "Damien, insegnante di francese, sorridente",
   pol1: "Damien<detail>Il tuo prof</detail>",
   alt_saiyuki: "Saiyuki, lo shiba inu di Damien, sdraiato su un letto",
   pol2: "Saiyuki<detail>Direttore didattico a quattro zampe</detail>",
   about_eyebrow: "Il tuo prof",
   about_h2: "Ciao, sono Damien.",
-  about_p1: "Sono un insegnante di francese madrelingua e vivo in Provenza. Ho tenuto centinaia di ore di lezioni online e ho accompagnato decine e decine di adulti, da ogni angolo del mondo, che volevano finalmente trovare il coraggio di parlare francese.",
-  about_p2: "Nel mio percorso ho studiato letteratura francese, lavorato nel marketing a Parigi e passato diversi anni tra Pechino e Shanghai su progetti internazionali per grandi marchi. Ordinare un caffè, fare due chiacchiere con i vicini o guidare una riunione con clienti francesi: insegno il francese che serve davvero, perché ho vissuto ognuna di queste situazioni.",
-  about_p3: "So anche cosa vuol dire stare dall'altra parte. Ho avuto insegnanti di lingue che prendevano in giro, mettevano fretta e correggevano davanti a tutta la classe. Per questo le mie lezioni sono l'esatto contrario: pazienza, gentilezza e francese autentico, quello della vita vera. Si parla dal primo giorno, si ride, si sbaglia, e trovo sempre un progresso da festeggiare, anche piccolo.",
-  about_p4: "E sì, Saiyuki, il mio shiba inu, ogni tanto si intrufola in lezione. Non parla molto, ma gli studenti lo adorano.",
+  about_p1:
+    "Sono un insegnante di francese madrelingua e vivo in Provenza. Ho tenuto centinaia di ore di lezioni online e ho accompagnato decine e decine di adulti, da ogni angolo del mondo, che volevano finalmente trovare il coraggio di parlare francese.",
+  about_p2:
+    "Nel mio percorso ho studiato letteratura francese, lavorato nel marketing a Parigi e passato diversi anni tra Pechino e Shanghai su progetti internazionali per grandi marchi. Ordinare un caffè, fare due chiacchiere con i vicini o guidare una riunione con clienti francesi: insegno il francese che serve davvero, perché ho vissuto ognuna di queste situazioni.",
+  about_p3:
+    "So anche cosa vuol dire stare dall'altra parte. Ho avuto insegnanti di lingue che prendevano in giro, mettevano fretta e correggevano davanti a tutta la classe. Per questo le mie lezioni sono l'esatto contrario: pazienza, gentilezza e francese autentico, quello della vita vera. Si parla dal primo giorno, si ride, si sbaglia, e trovo sempre un progresso da festeggiare, anche piccolo.",
+  about_p4:
+    "E sì, Saiyuki, il mio shiba inu, ogni tanto si intrufola in lezione. Non parla molto, ma gli studenti lo adorano.",
   facts_aria: "Percorso",
   fact1: "Studi di letteratura francese",
   fact2: "Esperienza nel marketing a Parigi",
@@ -91,7 +113,8 @@ export const it: Messages = {
   fact4: "Diversi anni a Pechino e Shanghai",
   fact5: "Francese commerciale",
   how_h2: "Facile da regalare, <em>semplice da usare.</em>",
-  how_p: "Niente procedure complicate: bastano un paio di minuti per regalarlo, e chi lo riceve comincia quando vuole.",
+  how_p:
+    "Niente procedure complicate: bastano un paio di minuti per regalarlo, e chi lo riceve comincia quando vuole.",
   s1_h: "Scegli il buono",
   s1_p: "Clicca sul pulsante e paga in tutta sicurezza, direttamente da questa pagina. In un paio di minuti è fatta.",
   s2_h: "Ricevi il codice regalo",
@@ -126,12 +149,14 @@ export const it: Messages = {
   per_lesson: "Cioè 22,50\u00a0€ a lezione invece di 25\u00a0€.",
   micro_offer: "Pagamento sicuro · Ti arriva via email · Valido un anno",
   checkout_h: "Pagamento sicuro",
-  checkout_p: "Paga in tutta sicurezza senza lasciare questa pagina. Il codice regalo ti arriva subito via email.",
+  checkout_p:
+    "Paga in tutta sicurezza senza lasciare questa pagina. Il codice regalo ti arriva subito via email.",
   checkout_loading: "Caricamento del pagamento sicuro",
   fallback_p: "Il modulo di pagamento ci sta mettendo un po' più del previsto.",
   fallback_btn: "Apri il pagamento sicuro",
   iframe_title: "Pagamento sicuro del buono regalo di Natale",
-  checkout_alt: "Preferisci pagare in una pagina a parte? <checkout>Apri il pagamento in una nuova scheda<sr> (si apre in una nuova scheda)</sr></checkout>",
+  checkout_alt:
+    "Preferisci pagare in una pagina a parte? <checkout>Apri il pagamento in una nuova scheda<sr> (si apre in una nuova scheda)</sr></checkout>",
   faq_eyebrow: "Domande frequenti",
   faq_h2: "Qualche dubbio? <em>Ecco le risposte.</em>",
   q1: "Serve sapere già il francese per iniziare?",
@@ -155,8 +180,10 @@ export const it: Messages = {
   q10: "Fai lezione ai bambini?",
   a10: "No, lavoro solo con adulti, con lezioni individuali. Insegnare ai bambini richiede un approccio completamente diverso, e preferisco concentrarmi su ciò che so fare meglio.",
   final_h2: "Questo Natale, regala parole <em>che restano.</em>",
-  final_lead: "Quattro lezioni, un anno intero per goderle e un prof che trasforma ogni incontro in un momento in cui, finalmente, si osa parlare.",
-  final_note: "90\u00a0€ invece di 100\u00a0€ fino al 25 dicembre alle 23:59 (ora di Parigi).",
+  final_lead:
+    "Quattro lezioni, un anno intero per goderle e un prof che trasforma ogni incontro in un momento in cui, finalmente, si osa parlare.",
+  final_note:
+    "90\u00a0€ invece di 100\u00a0€ fino al 25 dicembre alle 23:59 (ora di Parigi).",
   final_micro: "Una domanda prima di decidere? Scrivimi a <email/>",
   footer_tagline: "Parla francese, senza paura.",
   nav_footer: "Piè di pagina",
@@ -166,21 +193,25 @@ export const it: Messages = {
   f_privacy: "Privacy",
   f_legal: "Note legali",
   lang_group: "Lingua",
-  f_music: "Musica: «We Wish You A Merry Christmas» di NastelBom, tramite Pixabay",
+  f_music:
+    "Musica: «We Wish You A Merry Christmas» di NastelBom, tramite Pixabay",
   m_aria_play: "Avvia la musica di Natale",
   m_label: "Musica di Natale",
   s_promo: "<b>90\u00a0€</b><s>100\u00a0€</s><br/>Fino al 25 dic.",
   s_after: "<b>100\u00a0€</b><br/>Buono regalo",
   s_btn: "Regala",
-  meta_title: "Buono regalo di Natale: regala lezioni di francese | Learn French with Damien",
-  meta_desc: "Questo Natale regala il francese: 4 lezioni private online da 50 minuti con un insegnante madrelingua. 90\u00a0€ invece di 100\u00a0€ fino al 25 dicembre, valido un anno.",
+  meta_title:
+    "Buono regalo di Natale: regala lezioni di francese | Learn French with Damien",
+  meta_desc:
+    "Questo Natale regala il francese: 4 lezioni private online da 50 minuti con un insegnante madrelingua. 90\u00a0€ invece di 100\u00a0€ fino al 25 dicembre, valido un anno.",
   m_label_on: "Metti in pausa",
   m_aria_pause: "Metti in pausa la musica di Natale",
   // 404 page
   nf_title: "Pagina non trovata",
   nf_eyebrow: "Errore 404",
   nf_h1: "Ops, questa pagina si è persa nella metro di Parigi.",
-  nf_lead: "Forse c'è un errore di battitura nel link, o la pagina ha traslocato. Niente panico, a volte si perdono anche i parigini. Ecco la strada del ritorno:",
+  nf_lead:
+    "Forse c'è un errore di battitura nel link, o la pagina ha traslocato. Niente panico, a volte si perdono anche i parigini. Ecco la strada del ritorno:",
   nf_back: "Torna al buono regalo di Natale",
   nf_site: "Vai al mio sito",
   nf_caption: "Anche il croissant ha sbagliato strada.",

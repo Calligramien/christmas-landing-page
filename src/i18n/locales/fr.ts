@@ -1,5 +1,5 @@
 /** French translation. Same keys as en.ts, written natively rather than translated word for word. */
-import type { Messages } from '../types';
+import type { Messages } from "../types";
 
 export const fr: Messages = {
   skip: "Aller à l'offre",
@@ -7,8 +7,10 @@ export const fr: Messages = {
   badge: "Offre de Noël · jusqu'au 25 décembre",
   lang_label: "Changer de langue",
   hero_eyebrow: "Chèque cadeau de Noël",
-  hero_h1: "Pour Noël, offrez le plaisir de <em>parler français</em>, sans complexe.",
-  hero_lead: "Un mois de cours particuliers en ligne avec un prof natif\u00a0: quatre séances de 50 minutes, dans une ambiance bienveillante, entièrement pensées pour la personne à qui vous l'offrez. Son niveau, ses objectifs, son rythme.",
+  hero_h1:
+    "Pour Noël, offrez le plaisir de <em>parler français</em>, sans complexe.",
+  hero_lead:
+    "Un mois de cours particuliers en ligne avec un prof natif\u00a0: quatre séances de 50 minutes, dans une ambiance bienveillante, entièrement pensées pour la personne à qui vous l'offrez. Son niveau, ses objectifs, son rythme.",
   price_now_promo: "<sr>Prix de Noël\u00a0: </sr>90\u00a0€",
   price_now_after: "<sr>Prix\u00a0: </sr>100\u00a0€",
   price_was: "<sr>au lieu de </sr>100\u00a0€",
@@ -23,25 +25,30 @@ export const fr: Messages = {
   cd_hours: "Heures",
   cd_min: "Minutes",
   cd_sec: "Secondes",
-  cd_note_hero: "Offre valable jusqu'au 25 décembre à 23 h 59 (heure de Paris).",
-  cd_expired: "L'offre de Noël est terminée, mais le chèque cadeau est toujours disponible.",
+  cd_note_hero:
+    "Offre valable jusqu'au 25 décembre à 23 h 59 (heure de Paris).",
+  cd_expired:
+    "L'offre de Noël est terminée, mais le chèque cadeau est toujours disponible.",
   cta_give: "Offrir ce chèque cadeau",
   cta_how: "Comment ça marche",
   micro_hero: "Paiement sécurisé · Envoyé par mail, à transférer ou à imprimer",
-  stage_aria: "Illustration du chèque cadeau\u00a0: un mois de français, quatre cours de 50 minutes, valable un an, noué d'un ruban rouge, avec une petite tour Eiffel, un timbre de Paris et un croissant.",
+  stage_aria:
+    "Illustration du chèque cadeau\u00a0: un mois de français, quatre cours de 50 minutes, valable un an, noué d'un ruban rouge, avec une petite tour Eiffel, un timbre de Paris et un croissant.",
   v_kicker: "Chèque cadeau · <fr>Noël</fr> 2026",
   v_title: "Un mois de français",
   v_tag: "Prix de Noël\u00a0: <b>90\u00a0€</b>",
   hint_fine: "Essayez de l'attraper et de la lancer.",
-  hint_touch: "Touchez la carte pour voir.",
+
   trust_aria: "Points forts",
   trust1: "Des centaines d'heures de cours en ligne",
   trust2: "Des dizaines et des dizaines d'élèves dans le monde entier",
   trust3: "Cours particuliers, 100\u202f% en ligne",
   trust4: "Prof natif, installé en Provence",
   why_eyebrow: "Pourquoi offrir des cours de français",
-  why_h2: "En février, la plupart des cadeaux sont déjà oubliés. <em>Une langue, elle, reste.</em>",
-  why_p: "Repensez aux cadeaux reçus ces dernières années. Lesquels ont vraiment compté\u202f? Souvent, ce sont ceux qui ont changé quelque chose\u00a0: un voyage, une compétence, ce petit déclic qui fait dire «\u00a0en fait, j'en suis capable\u00a0». C'est exactement ce que propose ce chèque cadeau.",
+  why_h2:
+    "En février, la plupart des cadeaux sont déjà oubliés. <em>Une langue, elle, reste.</em>",
+  why_p:
+    "Repensez aux cadeaux reçus ces dernières années. Lesquels ont vraiment compté\u202f? Souvent, ce sont ceux qui ont changé quelque chose\u00a0: un voyage, une compétence, ce petit déclic qui fait dire «\u00a0en fait, j'en suis capable\u00a0». C'est exactement ce que propose ce chèque cadeau.",
   compare_caption: "Un énième gadget face à des cours de français",
   th1: "Un énième gadget",
   th2: "Des cours de français",
@@ -54,36 +61,51 @@ export const fr: Messages = {
   c4a: "Oublié au printemps",
   c4b: "Utile dès le prochain voyage en France",
   grow_h: "Un cadeau qui prend de la valeur",
-  grow_p: "Chaque cours s'appuie sur le précédent. Au bout d'un mois, votre proche osera dire en français ce qu'il n'aurait jamais tenté à Noël.",
+  grow_p:
+    "Chaque cours s'appuie sur le précédent. Au bout d'un mois, votre proche osera dire en français ce qu'il n'aurait jamais tenté à Noël.",
   personal_h: "Un cadeau vraiment personnel",
-  personal_p: "Pas de manuel, pas de programme tout fait. Chaque cours se construit autour de lui\u00a0: sa personnalité, ce qui le passionne, ce qu'il a envie d'accomplir.",
+  personal_p:
+    "Pas de manuel, pas de programme tout fait. Chaque cours se construit autour de lui\u00a0: sa personnalité, ce qui le passionne, ce qu'il a envie d'accomplir.",
   story_h: "Un cadeau qui a du sens",
-  story_p: "Le voyage à Paris dont il parle depuis des années. La famille installée à Lyon. Ce film français qu'il rêve de voir en VO. Vous lui offrez le premier pas.",
+  story_p:
+    "Le voyage à Paris dont il parle depuis des années. La famille installée à Lyon. Ce film français qu'il rêve de voir en VO. Vous lui offrez le premier pas.",
   who_eyebrow: "Pour qui",
-  who_h2: "Grand débutant ou un peu rouillé, <em>chacun peut commencer en douceur.</em>",
+  who_h2:
+    "Grand débutant ou un peu rouillé, <em>chacun peut commencer en douceur.</em>",
   who1_h: "Partir de zéro",
-  who1_p: "Jamais fait de français, ou seulement «\u00a0bonjour\u00a0» et «\u00a0croissant\u00a0»\u202f? Parfait. On commence en anglais, tranquillement, et on parle dès le premier cours.",
+  who1_p:
+    "Jamais fait de français, ou seulement «\u00a0bonjour\u00a0» et «\u00a0croissant\u00a0»\u202f? Parfait. On commence en anglais, tranquillement, et on parle dès le premier cours.",
   who2_h: "Comprendre, mais bloquer à l'oral",
-  who2_p: "Il comprend bien plus qu'il ne le montre, mais dès qu'il faut parler, plus rien ne sort. C'est exactement pour ça que j'ai conçu mes cours.",
+  who2_p:
+    "Il comprend bien plus qu'il ne le montre, mais dès qu'il faut parler, plus rien ne sort. C'est exactement pour ça que j'ai conçu mes cours.",
   who3_h: "Voyages et vie de tous les jours",
-  who3_p: "Commander au restaurant, discuter avec les voisins, demander son chemin et comprendre la réponse. Du vrai français, pour de vraies situations.",
+  who3_p:
+    "Commander au restaurant, discuter avec les voisins, demander son chemin et comprendre la réponse. Du vrai français, pour de vraies situations.",
   who4_h: "Reprendre le français",
-  who4_p: "Le français du lycée, des années sans pratiquer, un peu rouillé\u202f? On dépoussière tout ça ensemble, sans pression, et la confiance revient.",
+  who4_p:
+    "Le français du lycée, des années sans pratiquer, un peu rouillé\u202f? On dépoussière tout ça ensemble, sans pression, et la confiance revient.",
   who5_h: "Le français au travail",
-  who5_p: "Réunions, mails, présentations, échanges avec des clients ou des collègues francophones. Du français pro, enseigné par quelqu'un qui a travaillé dans le marketing et le commerce international.",
+  who5_p:
+    "Réunions, mails, présentations, échanges avec des clients ou des collègues francophones. Du français pro, enseigné par quelqu'un qui a travaillé dans le marketing et le commerce international.",
   who6_h: "S'installer en France",
-  who6_p: "Un déménagement, une nouvelle vie. De la boulangerie à la mairie, votre proche apprendra à se débrouiller avec aisance au quotidien.",
-  who_note: "Les cours s'adressent aux <b>adultes</b>, en individuel. Seule condition\u00a0: être à l'aise en <b>anglais</b>.",
+  who6_p:
+    "Un déménagement, une nouvelle vie. De la boulangerie à la mairie, votre proche apprendra à se débrouiller avec aisance au quotidien.",
+  who_note:
+    "Les cours s'adressent aux <b>adultes</b>, en individuel. Seule condition\u00a0: être à l'aise en <b>anglais</b>.",
   alt_damien: "Damien, professeur de français, souriant",
   pol1: "Damien<detail>Votre prof</detail>",
   alt_saiyuki: "Saiyuki, le shiba inu de Damien, allongé sur un lit",
   pol2: "Saiyuki<detail>Directeur pédagogique à quatre pattes</detail>",
   about_eyebrow: "Votre prof",
   about_h2: "Bonjour, moi c'est Damien.",
-  about_p1: "Je suis prof de français natif et je vis en Provence. J'ai donné des centaines d'heures de cours en ligne et accompagné des dizaines et des dizaines d'adultes, venus des quatre coins du monde, qui voulaient enfin oser parler français.",
-  about_p2: "Au fil de mon parcours, j'ai étudié la littérature française, travaillé dans le marketing à Paris et passé plusieurs années entre Pékin et Shanghai sur des projets internationaux pour de grandes marques. Commander un café, discuter avec ses voisins ou mener une réunion avec des clients français\u00a0: j'enseigne le français dont on a réellement besoin, parce que je connais chacune de ces situations de l'intérieur.",
-  about_p3: "Je sais aussi ce que c'est d'être de l'autre côté. J'ai eu des profs de langue qui se moquaient, qui pressaient, qui reprenaient les élèves devant toute la classe. Alors mes cours, c'est tout l'inverse\u00a0: de la patience, de la bienveillance et du français authentique, celui de la vraie vie. On parle dès le premier jour, on rit, on se trompe, et je trouve toujours un progrès à fêter, même petit.",
-  about_p4: "Et oui, Saiyuki, mon shiba inu, s'invite parfois en cours. Il ne parle pas beaucoup, mais les élèves l'adorent.",
+  about_p1:
+    "Je suis prof de français natif et je vis en Provence. J'ai donné des centaines d'heures de cours en ligne et accompagné des dizaines et des dizaines d'adultes, venus des quatre coins du monde, qui voulaient enfin oser parler français.",
+  about_p2:
+    "Au fil de mon parcours, j'ai étudié la littérature française, travaillé dans le marketing à Paris et passé plusieurs années entre Pékin et Shanghai sur des projets internationaux pour de grandes marques. Commander un café, discuter avec ses voisins ou mener une réunion avec des clients français\u00a0: j'enseigne le français dont on a réellement besoin, parce que je connais chacune de ces situations de l'intérieur.",
+  about_p3:
+    "Je sais aussi ce que c'est d'être de l'autre côté. J'ai eu des profs de langue qui se moquaient, qui pressaient, qui reprenaient les élèves devant toute la classe. Alors mes cours, c'est tout l'inverse\u00a0: de la patience, de la bienveillance et du français authentique, celui de la vraie vie. On parle dès le premier jour, on rit, on se trompe, et je trouve toujours un progrès à fêter, même petit.",
+  about_p4:
+    "Et oui, Saiyuki, mon shiba inu, s'invite parfois en cours. Il ne parle pas beaucoup, mais les élèves l'adorent.",
   facts_aria: "Parcours",
   fact1: "Études de lettres",
   fact2: "Expérience marketing à Paris",
@@ -91,7 +113,8 @@ export const fr: Messages = {
   fact4: "Plusieurs années à Pékin et Shanghai",
   fact5: "Français des affaires",
   how_h2: "Simple à offrir, <em>facile à utiliser.</em>",
-  how_p: "Aucune démarche compliquée\u00a0: quelques minutes suffisent pour l'offrir, et votre proche commence quand il veut.",
+  how_p:
+    "Aucune démarche compliquée\u00a0: quelques minutes suffisent pour l'offrir, et votre proche commence quand il veut.",
   s1_h: "Choisissez le chèque cadeau",
   s1_p: "Cliquez sur le bouton et réglez en toute sécurité, directement sur cette page. C'est fait en quelques minutes.",
   s2_h: "Recevez le code cadeau",
@@ -102,7 +125,8 @@ export const fr: Messages = {
   s4_p: "Le premier cours, c'est une conversation tranquille pour faire le point sur son niveau et ses envies. Ensuite, chaque cours est pensé pour lui.",
   tip: "<b>Bon à savoir\u00a0:</b> je recommande à votre proche de créer un compte client gratuit au moment de réserver. Il verra combien de cours il lui reste, pourra déplacer un cours en deux clics et retrouvera tout au même endroit. Le chèque cadeau est valable un an, rien ne presse. Et s'il a envie de continuer, le deuxième mois bénéficie de 10\u202f% de remise.",
   perks_eyebrow: "Ce qui fait la différence",
-  perks_h2: "Des cours de français pas comme les autres. <em>Et c'est voulu.</em>",
+  perks_h2:
+    "Des cours de français pas comme les autres. <em>Et c'est voulu.</em>",
   p1_h: "Zéro jugement",
   p1_p: "Les erreurs font partie du jeu\u00a0: on les accueille et on les travaille ensemble. Quand on se sent en confiance, les mots finissent par venir.",
   p2_h: "Du français bien vivant",
@@ -126,12 +150,15 @@ export const fr: Messages = {
   per_lesson: "Soit 22,50\u00a0€ le cours au lieu de 25\u00a0€.",
   micro_offer: "Paiement sécurisé · Envoyé par mail · Valable un an",
   checkout_h: "Paiement sécurisé",
-  checkout_p: "Réglez en toute sécurité sans quitter cette page. Le code cadeau vous est envoyé par mail dans la foulée.",
+  checkout_p:
+    "Réglez en toute sécurité sans quitter cette page. Le code cadeau vous est envoyé par mail dans la foulée.",
   checkout_loading: "Chargement du paiement sécurisé",
-  fallback_p: "Le module de paiement met un peu plus de temps que prévu à s'afficher.",
+  fallback_p:
+    "Le module de paiement met un peu plus de temps que prévu à s'afficher.",
   fallback_btn: "Ouvrir le paiement sécurisé",
   iframe_title: "Paiement sécurisé du chèque cadeau de Noël",
-  checkout_alt: "Vous préférez payer sur une page dédiée\u202f? <checkout>Ouvrir le paiement dans un nouvel onglet<sr> (s'ouvre dans un nouvel onglet)</sr></checkout>",
+  checkout_alt:
+    "Vous préférez payer sur une page dédiée\u202f? <checkout>Ouvrir le paiement dans un nouvel onglet<sr> (s'ouvre dans un nouvel onglet)</sr></checkout>",
   faq_eyebrow: "Questions fréquentes",
   faq_h2: "Une question\u202f? <em>Voici les réponses.</em>",
   q1: "Pas besoin de parler français pour commencer\u202f?",
@@ -155,9 +182,12 @@ export const fr: Messages = {
   q10: "Vous donnez des cours aux enfants\u202f?",
   a10: "Non, je travaille uniquement avec des adultes, en individuel. Enseigner aux enfants demande une tout autre approche, et je préfère me concentrer sur ce que je fais le mieux.",
   final_h2: "Pour Noël, offrez des mots <em>qui restent.</em>",
-  final_lead: "Quatre cours, toute une année pour en profiter, et un prof qui fait de chaque séance un moment où l'on ose enfin parler.",
-  final_note: "90\u00a0€ au lieu de 100\u00a0€ jusqu'au 25 décembre à 23 h 59 (heure de Paris).",
-  final_micro: "Une question avant de vous décider\u202f? Vous pouvez m'écrire à <email/>",
+  final_lead:
+    "Quatre cours, toute une année pour en profiter, et un prof qui fait de chaque séance un moment où l'on ose enfin parler.",
+  final_note:
+    "90\u00a0€ au lieu de 100\u00a0€ jusqu'au 25 décembre à 23 h 59 (heure de Paris).",
+  final_micro:
+    "Une question avant de vous décider\u202f? Vous pouvez m'écrire à <email/>",
   footer_tagline: "Parlez français, sans complexe.",
   nav_footer: "Pied de page",
   f_main: "Site principal",
@@ -166,21 +196,25 @@ export const fr: Messages = {
   f_privacy: "Confidentialité",
   f_legal: "Mentions légales",
   lang_group: "Langue",
-  f_music: "Musique\u00a0: «\u00a0We Wish You A Merry Christmas\u00a0» par NastelBom, via Pixabay",
+  f_music:
+    "Musique\u00a0: «\u00a0We Wish You A Merry Christmas\u00a0» par NastelBom, via Pixabay",
   m_aria_play: "Lancer la musique de Noël",
   m_label: "Musique de Noël",
   s_promo: "<b>90\u00a0€</b><s>100\u00a0€</s><br/>Jusqu'au 25 déc.",
   s_after: "<b>100\u00a0€</b><br/>Chèque cadeau",
   s_btn: "Offrir",
-  meta_title: "Chèque cadeau de Noël\u00a0: offrez des cours de français | Learn French with Damien",
-  meta_desc: "Pour Noël, offrez le français\u00a0: 4 cours particuliers en ligne de 50 minutes avec un prof natif. 90\u00a0€ au lieu de 100\u00a0€ jusqu'au 25 décembre, valable un an.",
+  meta_title:
+    "Chèque cadeau de Noël\u00a0: offrez des cours de français | Learn French with Damien",
+  meta_desc:
+    "Pour Noël, offrez le français\u00a0: 4 cours particuliers en ligne de 50 minutes avec un prof natif. 90\u00a0€ au lieu de 100\u00a0€ jusqu'au 25 décembre, valable un an.",
   m_label_on: "Couper la musique",
   m_aria_pause: "Mettre la musique de Noël en pause",
   // 404 page
   nf_title: "Page introuvable",
   nf_eyebrow: "Erreur 404",
   nf_h1: "Oups, cette page s'est perdue dans le métro parisien.",
-  nf_lead: "Il se peut que le lien contienne une faute de frappe, ou que la page ait déménagé. Pas de panique, même les Parisiens se perdent parfois. Voici le chemin du retour\u00a0:",
+  nf_lead:
+    "Il se peut que le lien contienne une faute de frappe, ou que la page ait déménagé. Pas de panique, même les Parisiens se perdent parfois. Voici le chemin du retour\u00a0:",
   nf_back: "Retour au chèque cadeau de Noël",
   nf_site: "Voir mon site",
   nf_caption: "Même le croissant s'est trompé de chemin.",

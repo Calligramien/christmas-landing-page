@@ -1,5 +1,5 @@
 /** German translation. Same keys as en.ts, written natively rather than translated word for word. */
-import type { Messages } from '../types';
+import type { Messages } from "../types";
 
 export const de: Messages = {
   skip: "Direkt zum Angebot",
@@ -7,8 +7,10 @@ export const de: Messages = {
   badge: "Weihnachtsangebot · bis 25. Dezember",
   lang_label: "Sprache wechseln",
   hero_eyebrow: "Weihnachtsgutschein",
-  hero_h1: "Verschenk zu Weihnachten den Mut, <em>Französisch zu sprechen</em>, ganz ohne Hemmungen.",
-  hero_lead: "Ein Monat Einzelunterricht online mit einem französischen Muttersprachler: vier Stunden à 50 Minuten, entspannt und ohne Leistungsdruck, ganz auf die beschenkte Person zugeschnitten. Passend zu ihrem Niveau, ihren Zielen und ihrem Tempo.",
+  hero_h1:
+    "Verschenk zu Weihnachten den Mut, <em>Französisch zu sprechen</em>, ganz ohne Hemmungen.",
+  hero_lead:
+    "Ein Monat Einzelunterricht online mit einem französischen Muttersprachler: vier Stunden à 50 Minuten, entspannt und ohne Leistungsdruck, ganz auf die beschenkte Person zugeschnitten. Passend zu ihrem Niveau, ihren Zielen und ihrem Tempo.",
   price_now_promo: "<sr>Weihnachtspreis: </sr>90\u00a0€",
   price_now_after: "<sr>Preis: </sr>100\u00a0€",
   price_was: "<sr>statt </sr>100\u00a0€",
@@ -24,24 +26,29 @@ export const de: Messages = {
   cd_min: "Minuten",
   cd_sec: "Sekunden",
   cd_note_hero: "Gültig bis zum 25. Dezember, 23:59 Uhr (Pariser Zeit).",
-  cd_expired: "Das Weihnachtsangebot ist vorbei, den Gutschein gibt es aber weiterhin.",
+  cd_expired:
+    "Das Weihnachtsangebot ist vorbei, den Gutschein gibt es aber weiterhin.",
   cta_give: "Gutschein verschenken",
   cta_how: "So funktioniert's",
-  micro_hero: "Sichere Zahlung · Kommt per Mail, zum Weiterleiten oder Ausdrucken",
-  stage_aria: "Illustration des Gutscheins: ein Monat Französisch, vier Stunden à 50 Minuten, ein Jahr gültig, mit roter Schleife, einem kleinen Eiffelturm, einer Pariser Briefmarke und einem Croissant.",
+  micro_hero:
+    "Sichere Zahlung · Kommt per Mail, zum Weiterleiten oder Ausdrucken",
+  stage_aria:
+    "Illustration des Gutscheins: ein Monat Französisch, vier Stunden à 50 Minuten, ein Jahr gültig, mit roter Schleife, einem kleinen Eiffelturm, einer Pariser Briefmarke und einem Croissant.",
   v_kicker: "Gutschein · <fr>Noël</fr> 2026",
   v_title: "Ein Monat Französisch",
   v_tag: "Weihnachtspreis: <b>90\u00a0€</b>",
   hint_fine: "Schnapp ihn dir und wirf ihn mal.",
-  hint_touch: "Tipp den Gutschein an.",
+
   trust_aria: "Auf einen Blick",
   trust1: "Hunderte Stunden Onlineunterricht",
   trust2: "Dutzende Lernende auf der ganzen Welt",
   trust3: "Einzelunterricht, 100\u202f% online",
   trust4: "Muttersprachler aus der Provence",
   why_eyebrow: "Warum Französischstunden schenken",
-  why_h2: "Im Februar sind die meisten Geschenke vergessen. <em>Eine Sprache bleibt.</em>",
-  why_p: "Denk mal an die Geschenke der letzten Jahre. Welche sind dir wirklich im Gedächtnis geblieben? Meistens die, die etwas verändert haben: eine Reise, etwas Neues, das man gelernt hat, dieser kleine Moment, in dem man denkt: „Hey, ich kann das ja.“ Genau diesen Moment verschenkst du mit diesem Gutschein.",
+  why_h2:
+    "Im Februar sind die meisten Geschenke vergessen. <em>Eine Sprache bleibt.</em>",
+  why_p:
+    "Denk mal an die Geschenke der letzten Jahre. Welche sind dir wirklich im Gedächtnis geblieben? Meistens die, die etwas verändert haben: eine Reise, etwas Neues, das man gelernt hat, dieser kleine Moment, in dem man denkt: „Hey, ich kann das ja.“ Genau diesen Moment verschenkst du mit diesem Gutschein.",
   compare_caption: "Noch ein Gegenstand im Vergleich zu Französischstunden",
   th1: "Noch ein Gegenstand",
   th2: "Französischstunden",
@@ -54,36 +61,51 @@ export const de: Messages = {
   c4a: "Im Frühling vergessen",
   c4b: "Schon bei der nächsten Frankreichreise nützlich",
   grow_h: "Ein Geschenk, das mit der Zeit wächst",
-  grow_p: "Jede Stunde baut auf der letzten auf. Nach einem Monat traut man sich, auf Französisch Dinge zu sagen, an die an Weihnachten noch gar nicht zu denken war.",
+  grow_p:
+    "Jede Stunde baut auf der letzten auf. Nach einem Monat traut man sich, auf Französisch Dinge zu sagen, an die an Weihnachten noch gar nicht zu denken war.",
   personal_h: "Ein wirklich persönliches Geschenk",
-  personal_p: "Kein Lehrbuch, kein Programm von der Stange. Jede Stunde dreht sich um die beschenkte Person: ihre Art, ihre Leidenschaften, ihre Ziele.",
+  personal_p:
+    "Kein Lehrbuch, kein Programm von der Stange. Jede Stunde dreht sich um die beschenkte Person: ihre Art, ihre Leidenschaften, ihre Ziele.",
   story_h: "Ein Geschenk mit Bedeutung",
-  story_p: "Die Parisreise, von der seit Jahren die Rede ist. Die Familie in Lyon. Der französische Film, den man endlich im Original sehen möchte. Du schenkst den ersten Schritt.",
+  story_p:
+    "Die Parisreise, von der seit Jahren die Rede ist. Die Familie in Lyon. Der französische Film, den man endlich im Original sehen möchte. Du schenkst den ersten Schritt.",
   who_eyebrow: "Für wen",
-  who_h2: "Ob ganz neu dabei oder etwas eingerostet: <em>Jeder kann ganz entspannt loslegen.</em>",
+  who_h2:
+    "Ob ganz neu dabei oder etwas eingerostet: <em>Jeder kann ganz entspannt loslegen.</em>",
   who1_h: "Bei null anfangen",
-  who1_p: "Noch nie Französisch gelernt oder nur „bonjour“ und „croissant“ im Kopf? Perfekt. Wir starten auf Englisch, ganz in Ruhe, und sprechen schon in der ersten Stunde.",
+  who1_p:
+    "Noch nie Französisch gelernt oder nur „bonjour“ und „croissant“ im Kopf? Perfekt. Wir starten auf Englisch, ganz in Ruhe, und sprechen schon in der ersten Stunde.",
   who2_h: "Viel verstehen, aber beim Sprechen blockieren",
-  who2_p: "Man versteht viel mehr, als man zeigt, aber sobald man selbst reden soll, kommt nichts raus. Genau dafür habe ich meinen Unterricht entwickelt.",
+  who2_p:
+    "Man versteht viel mehr, als man zeigt, aber sobald man selbst reden soll, kommt nichts raus. Genau dafür habe ich meinen Unterricht entwickelt.",
   who3_h: "Reisen und Alltag",
-  who3_p: "Im Restaurant bestellen, mit den Nachbarn plaudern, nach dem Weg fragen und die Antwort auch verstehen. Echtes Französisch für echte Situationen.",
+  who3_p:
+    "Im Restaurant bestellen, mit den Nachbarn plaudern, nach dem Weg fragen und die Antwort auch verstehen. Echtes Französisch für echte Situationen.",
   who4_h: "Französisch auffrischen",
-  who4_p: "Schulfranzösisch, jahrelang nicht gesprochen, etwas eingerostet? Wir entstauben das gemeinsam, ohne Druck, und das Selbstvertrauen kommt von allein zurück.",
+  who4_p:
+    "Schulfranzösisch, jahrelang nicht gesprochen, etwas eingerostet? Wir entstauben das gemeinsam, ohne Druck, und das Selbstvertrauen kommt von allein zurück.",
   who5_h: "Französisch für den Beruf",
-  who5_p: "Meetings, Mails, Präsentationen, Gespräche mit französischsprachigen Kunden oder Kollegen. Businessfranzösisch von jemandem, der selbst im Marketing und im internationalen Handel gearbeitet hat.",
+  who5_p:
+    "Meetings, Mails, Präsentationen, Gespräche mit französischsprachigen Kunden oder Kollegen. Businessfranzösisch von jemandem, der selbst im Marketing und im internationalen Handel gearbeitet hat.",
   who6_h: "Neustart in Frankreich",
-  who6_p: "Ein Umzug, ein neues Leben. Von der Bäckerei bis zum Rathaus: Schritt für Schritt klappt der Alltag ganz entspannt.",
-  who_note: "Der Unterricht richtet sich an <b>Erwachsene</b>, im Einzelformat. Einzige Voraussetzung: sich gut auf <b>Englisch</b> verständigen können.",
+  who6_p:
+    "Ein Umzug, ein neues Leben. Von der Bäckerei bis zum Rathaus: Schritt für Schritt klappt der Alltag ganz entspannt.",
+  who_note:
+    "Der Unterricht richtet sich an <b>Erwachsene</b>, im Einzelformat. Einzige Voraussetzung: sich gut auf <b>Englisch</b> verständigen können.",
   alt_damien: "Damien, Französischlehrer, lächelnd",
   pol1: "Damien<detail>Dein Lehrer</detail>",
   alt_saiyuki: "Saiyuki, Damiens Shiba Inu, auf einem Bett liegend",
   pol2: "Saiyuki<detail>Pädagogischer Leiter auf vier Pfoten</detail>",
   about_eyebrow: "Dein Lehrer",
   about_h2: "Hallo, ich bin Damien.",
-  about_p1: "Ich bin französischer Muttersprachler und lebe in der Provence. Ich habe Hunderte Stunden online unterrichtet und Dutzende Erwachsene aus allen Ecken der Welt begleitet, die sich endlich trauen wollten, Französisch zu sprechen.",
-  about_p2: "Auf meinem Weg habe ich französische Literatur studiert, in Paris im Marketing gearbeitet und mehrere Jahre in Peking und Shanghai internationale Projekte für große Marken betreut. Einen Kaffee bestellen, mit den Nachbarn plaudern oder ein Meeting mit französischen Kunden leiten: Ich unterrichte das Französisch, das man wirklich braucht, weil ich jede dieser Situationen selbst erlebt habe.",
-  about_p3: "Ich weiß auch, wie es sich auf der anderen Seite anfühlt. Ich hatte Sprachlehrer, die sich lustig machten, drängelten und vor der ganzen Klasse korrigierten. Deshalb ist mein Unterricht das genaue Gegenteil: Geduld, Herzlichkeit und echtes Französisch, so wie es im Leben gesprochen wird. Wir sprechen ab dem ersten Tag, lachen, machen Fehler, und ich finde immer einen Fortschritt, den wir feiern können, auch wenn er klein ist.",
-  about_p4: "Und ja, Saiyuki, mein Shiba Inu, schaut ab und zu im Unterricht vorbei. Er sagt nicht viel, aber alle lieben ihn.",
+  about_p1:
+    "Ich bin französischer Muttersprachler und lebe in der Provence. Ich habe Hunderte Stunden online unterrichtet und Dutzende Erwachsene aus allen Ecken der Welt begleitet, die sich endlich trauen wollten, Französisch zu sprechen.",
+  about_p2:
+    "Auf meinem Weg habe ich französische Literatur studiert, in Paris im Marketing gearbeitet und mehrere Jahre in Peking und Shanghai internationale Projekte für große Marken betreut. Einen Kaffee bestellen, mit den Nachbarn plaudern oder ein Meeting mit französischen Kunden leiten: Ich unterrichte das Französisch, das man wirklich braucht, weil ich jede dieser Situationen selbst erlebt habe.",
+  about_p3:
+    "Ich weiß auch, wie es sich auf der anderen Seite anfühlt. Ich hatte Sprachlehrer, die sich lustig machten, drängelten und vor der ganzen Klasse korrigierten. Deshalb ist mein Unterricht das genaue Gegenteil: Geduld, Herzlichkeit und echtes Französisch, so wie es im Leben gesprochen wird. Wir sprechen ab dem ersten Tag, lachen, machen Fehler, und ich finde immer einen Fortschritt, den wir feiern können, auch wenn er klein ist.",
+  about_p4:
+    "Und ja, Saiyuki, mein Shiba Inu, schaut ab und zu im Unterricht vorbei. Er sagt nicht viel, aber alle lieben ihn.",
   facts_aria: "Werdegang",
   fact1: "Studium der französischen Literatur",
   fact2: "Marketingerfahrung in Paris",
@@ -91,7 +113,8 @@ export const de: Messages = {
   fact4: "Mehrere Jahre in Peking und Shanghai",
   fact5: "Businessfranzösisch",
   how_h2: "Schnell verschenkt, <em>leicht eingelöst.</em>",
-  how_p: "Kein Papierkram: In ein paar Minuten ist der Gutschein verschenkt, und die beschenkte Person legt los, wann es ihr passt.",
+  how_p:
+    "Kein Papierkram: In ein paar Minuten ist der Gutschein verschenkt, und die beschenkte Person legt los, wann es ihr passt.",
   s1_h: "Gutschein auswählen",
   s1_p: "Klick auf den Button und bezahl sicher, direkt hier auf der Seite. Das dauert nur ein paar Minuten.",
   s2_h: "Geschenkcode erhalten",
@@ -102,7 +125,8 @@ export const de: Messages = {
   s4_p: "Die erste Stunde ist ein entspanntes Gespräch, um Niveau und Wünsche kennenzulernen. Danach ist jede Stunde maßgeschneidert.",
   tip: "<b>Kleiner Tipp:</b> Beim Buchen lohnt sich ein kostenloses Kundenkonto. Dann sieht man, wie viele Stunden noch übrig sind, kann Termine mit zwei Klicks verschieben und hat alles an einem Ort. Der Gutschein gilt ein Jahr, also keine Eile. Und wer Lust auf mehr hat, bekommt 10\u202f% Rabatt auf den zweiten Monat.",
   perks_eyebrow: "Was den Unterschied macht",
-  perks_h2: "Französisch lernen, mal ganz anders. <em>Und zwar mit Absicht.</em>",
+  perks_h2:
+    "Französisch lernen, mal ganz anders. <em>Und zwar mit Absicht.</em>",
   p1_h: "Keine Angst vor Fehlern",
   p1_p: "Fehler gehören dazu: Wir nehmen sie gelassen und arbeiten gemeinsam daran. Wer sich wohlfühlt, findet auch die Worte.",
   p2_h: "Lebendiges Französisch",
@@ -126,12 +150,14 @@ export const de: Messages = {
   per_lesson: "Also 22,50\u00a0€ pro Stunde statt 25\u00a0€.",
   micro_offer: "Sichere Zahlung · Kommt per Mail · Ein\u00a0Jahr\u00a0gültig",
   checkout_h: "Sichere Zahlung",
-  checkout_p: "Bezahl sicher, ohne diese Seite zu verlassen. Der Geschenkcode kommt sofort per Mail.",
+  checkout_p:
+    "Bezahl sicher, ohne diese Seite zu verlassen. Der Geschenkcode kommt sofort per Mail.",
   checkout_loading: "Sichere Zahlung wird geladen",
   fallback_p: "Das Zahlungsmodul braucht etwas länger als sonst.",
   fallback_btn: "Sichere Zahlung öffnen",
   iframe_title: "Sichere Zahlung für den Weihnachtsgutschein",
-  checkout_alt: "Lieber auf einer eigenen Seite bezahlen? <checkout>Zahlung in neuem Tab öffnen<sr> (öffnet sich in einem neuen Tab)</sr></checkout>",
+  checkout_alt:
+    "Lieber auf einer eigenen Seite bezahlen? <checkout>Zahlung in neuem Tab öffnen<sr> (öffnet sich in einem neuen Tab)</sr></checkout>",
   faq_eyebrow: "Häufige Fragen",
   faq_h2: "Noch Fragen? <em>Hier gibt's Antworten.</em>",
   q1: "Braucht man Französischkenntnisse für den Anfang?",
@@ -155,8 +181,10 @@ export const de: Messages = {
   q10: "Unterrichtest du auch Kinder?",
   a10: "Nein, ich arbeite ausschließlich mit Erwachsenen im Einzelunterricht. Kinder brauchen einen ganz anderen Ansatz, und ich konzentriere mich lieber auf das, was ich am besten kann.",
   final_h2: "Verschenk zu Weihnachten Worte, <em>die bleiben.</em>",
-  final_lead: "Vier Stunden, ein ganzes Jahr Zeit und ein Lehrer, der aus jeder Stunde einen Moment macht, in dem man sich endlich traut zu sprechen.",
-  final_note: "90\u00a0€ statt 100\u00a0€ bis zum 25. Dezember, 23:59 Uhr (Pariser Zeit).",
+  final_lead:
+    "Vier Stunden, ein ganzes Jahr Zeit und ein Lehrer, der aus jeder Stunde einen Moment macht, in dem man sich endlich traut zu sprechen.",
+  final_note:
+    "90\u00a0€ statt 100\u00a0€ bis zum 25. Dezember, 23:59 Uhr (Pariser Zeit).",
   final_micro: "Noch eine Frage vor dem Kauf? Schreib mir einfach an <email/>",
   footer_tagline: "Französisch sprechen, ganz ohne Angst.",
   nav_footer: "Fußzeile",
@@ -172,15 +200,18 @@ export const de: Messages = {
   s_promo: "<b>90\u00a0€</b><s>100\u00a0€</s><br/>Bis 25. Dez.",
   s_after: "<b>100\u00a0€</b><br/>Gutschein",
   s_btn: "Verschenken",
-  meta_title: "Weihnachtsgutschein: Französischstunden verschenken | Learn French with Damien",
-  meta_desc: "Verschenk zu Weihnachten Französisch: 4 Einzelstunden online à 50 Minuten mit einem französischen Muttersprachler. 90\u00a0€ statt 100\u00a0€ bis zum 25. Dezember, ein Jahr gültig.",
+  meta_title:
+    "Weihnachtsgutschein: Französischstunden verschenken | Learn French with Damien",
+  meta_desc:
+    "Verschenk zu Weihnachten Französisch: 4 Einzelstunden online à 50 Minuten mit einem französischen Muttersprachler. 90\u00a0€ statt 100\u00a0€ bis zum 25. Dezember, ein Jahr gültig.",
   m_label_on: "Musik pausieren",
   m_aria_pause: "Weihnachtsmusik pausieren",
   // 404 page
   nf_title: "Seite nicht gefunden",
   nf_eyebrow: "Fehler 404",
   nf_h1: "Hoppla, diese Seite hat sich in der Pariser Métro verlaufen.",
-  nf_lead: "Vielleicht hat sich ein Tippfehler in den Link geschlichen, oder die Seite ist umgezogen. Keine Sorge, selbst Pariser verlaufen sich manchmal. Hier geht's zurück:",
+  nf_lead:
+    "Vielleicht hat sich ein Tippfehler in den Link geschlichen, oder die Seite ist umgezogen. Keine Sorge, selbst Pariser verlaufen sich manchmal. Hier geht's zurück:",
   nf_back: "Zurück zum Weihnachtsgutschein",
   nf_site: "Zu meiner Website",
   nf_caption: "Selbst das Croissant hat sich verlaufen.",

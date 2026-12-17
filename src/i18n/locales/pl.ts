@@ -1,5 +1,5 @@
 /** Polish translation. Same keys as en.ts, written natively rather than translated word for word. */
-import type { Messages } from '../types';
+import type { Messages } from "../types";
 
 export const pl: Messages = {
   skip: "Przejdź do oferty",
@@ -7,8 +7,10 @@ export const pl: Messages = {
   badge: "Oferta świąteczna · do 25 grudnia",
   lang_label: "Zmień język",
   hero_eyebrow: "Świąteczny bon podarunkowy",
-  hero_h1: "W\u00a0te święta podaruj odwagę, by <em>mówić po francusku</em>, bez stresu.",
-  hero_lead: "Miesiąc prywatnych lekcji online z\u00a0rodzimym nauczycielem: cztery spotkania po 50 minut, w\u00a0życzliwej atmosferze i\u00a0bez presji, w\u00a0całości dopasowane do osoby, którą obdarowujesz. Jej poziom, jej cele, jej tempo.",
+  hero_h1:
+    "W\u00a0te święta podaruj odwagę, by <em>mówić po francusku</em>, bez stresu.",
+  hero_lead:
+    "Miesiąc prywatnych lekcji online z\u00a0rodzimym nauczycielem: cztery spotkania po 50 minut, w\u00a0życzliwej atmosferze i\u00a0bez presji, w\u00a0całości dopasowane do osoby, którą obdarowujesz. Jej poziom, jej cele, jej tempo.",
   price_now_promo: "<sr>Cena świąteczna: </sr>90\u00a0€",
   price_now_after: "<sr>Cena: </sr>100\u00a0€",
   price_was: "<sr>zamiast </sr>100\u00a0€",
@@ -23,26 +25,33 @@ export const pl: Messages = {
   cd_hours: "Godziny",
   cd_min: "Minuty",
   cd_sec: "Sekundy",
-  cd_note_hero: "Oferta ważna do 25 grudnia, do godziny 23:59 (czasu paryskiego).",
-  cd_expired: "Oferta świąteczna już się skończyła, ale bon podarunkowy wciąż jest dostępny.",
+  cd_note_hero:
+    "Oferta ważna do 25 grudnia, do godziny 23:59 (czasu paryskiego).",
+  cd_expired:
+    "Oferta świąteczna już się skończyła, ale bon podarunkowy wciąż jest dostępny.",
   cta_give: "Podaruj ten bon",
   cta_how: "Jak to działa",
-  micro_hero: "Bezpieczna płatność · Bon przychodzi mailem, do przesłania lub wydruku",
-  stage_aria: "Ilustracja bonu podarunkowego: miesiąc francuskiego, cztery lekcje po 50 minut, ważny przez rok, przewiązany czerwoną wstążką, obok mała wieża Eiffla, paryski znaczek i\u00a0rogalik.",
+  micro_hero:
+    "Bezpieczna płatność · Bon przychodzi mailem, do przesłania lub wydruku",
+  stage_aria:
+    "Ilustracja bonu podarunkowego: miesiąc francuskiego, cztery lekcje po 50 minut, ważny przez rok, przewiązany czerwoną wstążką, obok mała wieża Eiffla, paryski znaczek i\u00a0rogalik.",
   v_kicker: "Bon podarunkowy · <fr>Noël</fr> 2026",
   v_title: "Miesiąc francuskiego",
   v_tag: "Cena świąteczna: <b>90\u00a0€</b>",
   hint_fine: "Spróbuj go złapać i\u00a0rzucić.",
-  hint_touch: "Dotknij bonu i\u00a0zobacz.",
+
   trust_aria: "Najważniejsze",
   trust1: "Setki godzin lekcji online",
   trust2: "Dziesiątki uczniów na całym świecie",
   trust3: "Lekcje indywidualne, w\u00a0100% online",
   trust4: "Rodzimy nauczyciel z\u00a0Prowansji",
   why_eyebrow: "Dlaczego warto podarować lekcje francuskiego",
-  why_h2: "W\u00a0lutym o\u00a0większości prezentów nikt już nie pamięta. <em>Język zostaje na zawsze.</em>",
-  why_p: "Przypomnij sobie prezenty z\u00a0ostatnich lat. Które naprawdę zapadły ci w\u00a0pamięć? Zwykle te, które coś zmieniły: podróż, nowa umiejętność, ta chwila, w\u00a0której myślisz „a\u00a0jednak potrafię”. Właśnie to daje ten bon.",
-  compare_caption: "Kolejny drobiazg w\u00a0porównaniu z\u00a0lekcjami francuskiego",
+  why_h2:
+    "W\u00a0lutym o\u00a0większości prezentów nikt już nie pamięta. <em>Język zostaje na zawsze.</em>",
+  why_p:
+    "Przypomnij sobie prezenty z\u00a0ostatnich lat. Które naprawdę zapadły ci w\u00a0pamięć? Zwykle te, które coś zmieniły: podróż, nowa umiejętność, ta chwila, w\u00a0której myślisz „a\u00a0jednak potrafię”. Właśnie to daje ten bon.",
+  compare_caption:
+    "Kolejny drobiazg w\u00a0porównaniu z\u00a0lekcjami francuskiego",
   th1: "Kolejny drobiazg",
   th2: "Lekcje francuskiego",
   c1a: "Rozpakowany raz",
@@ -54,36 +63,51 @@ export const pl: Messages = {
   c4a: "Zapomniany do wiosny",
   c4b: "Przydatne już w\u00a0najbliższej podróży do Francji",
   grow_h: "Prezent, który zyskuje na wartości",
-  grow_p: "Każda lekcja opiera się na poprzedniej. Po miesiącu obdarowana osoba powie po francusku to, czego w\u00a0święta nawet nie próbowałaby powiedzieć.",
+  grow_p:
+    "Każda lekcja opiera się na poprzedniej. Po miesiącu obdarowana osoba powie po francusku to, czego w\u00a0święta nawet nie próbowałaby powiedzieć.",
   personal_h: "Naprawdę osobisty prezent",
-  personal_p: "Żadnego podręcznika ani gotowego programu. Każda lekcja powstaje z\u00a0myślą o\u00a0konkretnej osobie: jej charakterze, pasjach i\u00a0tym, co chce osiągnąć.",
+  personal_p:
+    "Żadnego podręcznika ani gotowego programu. Każda lekcja powstaje z\u00a0myślą o\u00a0konkretnej osobie: jej charakterze, pasjach i\u00a0tym, co chce osiągnąć.",
   story_h: "Prezent, który ma sens",
-  story_p: "Wymarzona podróż do Paryża, o\u00a0której mówi się od lat. Rodzina mieszkająca w\u00a0Lyonie. Francuski film, który chciałoby się obejrzeć w\u00a0oryginale. Podarujesz pierwszy krok.",
+  story_p:
+    "Wymarzona podróż do Paryża, o\u00a0której mówi się od lat. Rodzina mieszkająca w\u00a0Lyonie. Francuski film, który chciałoby się obejrzeć w\u00a0oryginale. Podarujesz pierwszy krok.",
   who_eyebrow: "Dla kogo",
-  who_h2: "Od zera czy z\u00a0lekko zardzewiałym francuskim, <em>każdy może zacząć spokojnie.</em>",
+  who_h2:
+    "Od zera czy z\u00a0lekko zardzewiałym francuskim, <em>każdy może zacząć spokojnie.</em>",
   who1_h: "Start od zera",
-  who1_p: "Zero francuskiego za sobą albo tylko „bonjour” i\u00a0„croissant”? Świetnie. Zaczynamy po angielsku, bez pośpiechu, i\u00a0mówimy już na pierwszej lekcji.",
+  who1_p:
+    "Zero francuskiego za sobą albo tylko „bonjour” i\u00a0„croissant”? Świetnie. Zaczynamy po angielsku, bez pośpiechu, i\u00a0mówimy już na pierwszej lekcji.",
   who2_h: "Rozumienie jest, gorzej z\u00a0mówieniem",
-  who2_p: "Rozumie znacznie więcej, niż pokazuje, ale gdy przychodzi czas na mówienie, słowa nie chcą wyjść. Właśnie z\u00a0myślą o\u00a0tym stworzyłem swoje lekcje.",
+  who2_p:
+    "Rozumie znacznie więcej, niż pokazuje, ale gdy przychodzi czas na mówienie, słowa nie chcą wyjść. Właśnie z\u00a0myślą o\u00a0tym stworzyłem swoje lekcje.",
   who3_h: "Podróże i\u00a0codzienność",
-  who3_p: "Zamawianie w\u00a0restauracji, rozmowa z\u00a0sąsiadami, pytanie o\u00a0drogę i\u00a0zrozumienie odpowiedzi. Prawdziwy francuski do prawdziwych sytuacji.",
+  who3_p:
+    "Zamawianie w\u00a0restauracji, rozmowa z\u00a0sąsiadami, pytanie o\u00a0drogę i\u00a0zrozumienie odpowiedzi. Prawdziwy francuski do prawdziwych sytuacji.",
   who4_h: "Powrót do francuskiego",
-  who4_p: "Francuski z\u00a0liceum, lata bez praktyki, trochę rdzy? Odkurzymy go razem, bez presji, a\u00a0pewność siebie wróci sama.",
+  who4_p:
+    "Francuski z\u00a0liceum, lata bez praktyki, trochę rdzy? Odkurzymy go razem, bez presji, a\u00a0pewność siebie wróci sama.",
   who5_h: "Francuski w\u00a0pracy",
-  who5_p: "Spotkania, maile, prezentacje, rozmowy z\u00a0francuskojęzycznymi klientami i\u00a0współpracownikami. Francuski biznesowy w\u00a0wykonaniu kogoś, kto pracował w\u00a0marketingu i\u00a0handlu międzynarodowym.",
+  who5_p:
+    "Spotkania, maile, prezentacje, rozmowy z\u00a0francuskojęzycznymi klientami i\u00a0współpracownikami. Francuski biznesowy w\u00a0wykonaniu kogoś, kto pracował w\u00a0marketingu i\u00a0handlu międzynarodowym.",
   who6_h: "Przeprowadzka do Francji",
-  who6_p: "Nowy dom, nowe życie. Od piekarni po urząd: obdarowana osoba nauczy się swobodnie radzić sobie na co dzień.",
-  who_note: "Lekcje są przeznaczone dla <b>dorosłych</b>, w\u00a0formie indywidualnej. Jedyny warunek: swobodna komunikacja po <b>angielsku</b>.",
+  who6_p:
+    "Nowy dom, nowe życie. Od piekarni po urząd: obdarowana osoba nauczy się swobodnie radzić sobie na co dzień.",
+  who_note:
+    "Lekcje są przeznaczone dla <b>dorosłych</b>, w\u00a0formie indywidualnej. Jedyny warunek: swobodna komunikacja po <b>angielsku</b>.",
   alt_damien: "Uśmiechnięty Damien, nauczyciel francuskiego",
   pol1: "Damien<detail>Twój nauczyciel</detail>",
   alt_saiyuki: "Saiyuki, shiba inu Damiena, leżący na łóżku",
   pol2: "Saiyuki<detail>Czworonożny dyrektor ds. nauczania</detail>",
   about_eyebrow: "Twój nauczyciel",
   about_h2: "Cześć, jestem Damien.",
-  about_p1: "Jestem rodzimym nauczycielem francuskiego i\u00a0mieszkam w\u00a0Prowansji. Poprowadziłem setki godzin lekcji online i\u00a0towarzyszyłem dziesiątkom dorosłych z\u00a0najróżniejszych zakątków świata, którzy chcieli wreszcie odważyć się mówić po francusku.",
-  about_p2: "Po drodze studiowałem literaturę francuską, pracowałem w\u00a0marketingu w\u00a0Paryżu i\u00a0spędziłem kilka lat w\u00a0Pekinie i\u00a0Szanghaju przy międzynarodowych projektach dla dużych marek. Zamówienie kawy, pogawędka z\u00a0sąsiadami czy spotkanie z\u00a0francuskimi klientami: uczę francuskiego, który jest naprawdę potrzebny, bo każdą z\u00a0tych sytuacji znam z\u00a0własnego doświadczenia.",
-  about_p3: "Wiem też, jak to jest po drugiej stronie. Miałem nauczycieli języków, którzy wyśmiewali, poganiali i\u00a0poprawiali przy całej klasie. Dlatego moje lekcje są dokładnie odwrotne: cierpliwość, życzliwość i\u00a0autentyczny francuski, taki z\u00a0prawdziwego życia. Mówimy od pierwszego dnia, śmiejemy się, mylimy, a\u00a0ja zawsze znajduję postęp, który warto świętować, nawet ten najmniejszy.",
-  about_p4: "I\u00a0tak, Saiyuki, mój shiba inu, czasem wpada na lekcje. Nie mówi zbyt wiele, ale uczniowie go uwielbiają.",
+  about_p1:
+    "Jestem rodzimym nauczycielem francuskiego i\u00a0mieszkam w\u00a0Prowansji. Poprowadziłem setki godzin lekcji online i\u00a0towarzyszyłem dziesiątkom dorosłych z\u00a0najróżniejszych zakątków świata, którzy chcieli wreszcie odważyć się mówić po francusku.",
+  about_p2:
+    "Po drodze studiowałem literaturę francuską, pracowałem w\u00a0marketingu w\u00a0Paryżu i\u00a0spędziłem kilka lat w\u00a0Pekinie i\u00a0Szanghaju przy międzynarodowych projektach dla dużych marek. Zamówienie kawy, pogawędka z\u00a0sąsiadami czy spotkanie z\u00a0francuskimi klientami: uczę francuskiego, który jest naprawdę potrzebny, bo każdą z\u00a0tych sytuacji znam z\u00a0własnego doświadczenia.",
+  about_p3:
+    "Wiem też, jak to jest po drugiej stronie. Miałem nauczycieli języków, którzy wyśmiewali, poganiali i\u00a0poprawiali przy całej klasie. Dlatego moje lekcje są dokładnie odwrotne: cierpliwość, życzliwość i\u00a0autentyczny francuski, taki z\u00a0prawdziwego życia. Mówimy od pierwszego dnia, śmiejemy się, mylimy, a\u00a0ja zawsze znajduję postęp, który warto świętować, nawet ten najmniejszy.",
+  about_p4:
+    "I\u00a0tak, Saiyuki, mój shiba inu, czasem wpada na lekcje. Nie mówi zbyt wiele, ale uczniowie go uwielbiają.",
   facts_aria: "Doświadczenie",
   fact1: "Studia z\u00a0literatury francuskiej",
   fact2: "Praca w\u00a0marketingu w\u00a0Paryżu",
@@ -91,7 +115,8 @@ export const pl: Messages = {
   fact4: "Kilka lat w\u00a0Pekinie i\u00a0Szanghaju",
   fact5: "Francuski biznesowy",
   how_h2: "Łatwo podarować, <em>łatwo wykorzystać.</em>",
-  how_p: "Żadnych skomplikowanych formalności: wystarczy kilka minut, a\u00a0obdarowana osoba zaczyna, kiedy chce.",
+  how_p:
+    "Żadnych skomplikowanych formalności: wystarczy kilka minut, a\u00a0obdarowana osoba zaczyna, kiedy chce.",
   s1_h: "Wybierz bon",
   s1_p: "Kliknij przycisk i\u00a0zapłać bezpiecznie, bezpośrednio na tej stronie. To zajmuje kilka minut.",
   s2_h: "Odbierz kod podarunkowy",
@@ -102,7 +127,8 @@ export const pl: Messages = {
   s4_p: "Pierwsza lekcja to spokojna rozmowa, żeby poznać poziom i\u00a0cele. Potem każda lekcja jest przygotowana specjalnie dla tej osoby.",
   tip: "<b>Dobra rada:</b> przy rezerwacji warto założyć darmowe konto klienta. Widać wtedy, ile lekcji zostało, termin można zmienić dwoma kliknięciami, a\u00a0wszystko jest w\u00a0jednym miejscu. Bon jest ważny przez rok, więc nie ma pośpiechu. A\u00a0jeśli pojawi się ochota na więcej, drugi miesiąc jest tańszy o\u00a010%.",
   perks_eyebrow: "Co wyróżnia te lekcje",
-  perks_h2: "Lekcje francuskiego, jakich nie znasz. <em>I\u00a0tak ma być.</em>",
+  perks_h2:
+    "Lekcje francuskiego, jakich nie znasz. <em>I\u00a0tak ma być.</em>",
   p1_h: "Zero oceniania",
   p1_p: "Błędy są częścią nauki: przyjmujemy je spokojnie i\u00a0pracujemy nad nimi razem. Kiedy czujesz się swobodnie, słowa same przychodzą.",
   p2_h: "Żywy francuski",
@@ -126,12 +152,14 @@ export const pl: Messages = {
   per_lesson: "Czyli 22,50\u00a0€ za lekcję zamiast 25\u00a0€.",
   micro_offer: "Bezpieczna płatność · Wysyłka mailem · Ważny przez rok",
   checkout_h: "Bezpieczna płatność",
-  checkout_p: "Zapłać bezpiecznie, nie opuszczając tej strony. Kod podarunkowy od razu przyjdzie mailem.",
+  checkout_p:
+    "Zapłać bezpiecznie, nie opuszczając tej strony. Kod podarunkowy od razu przyjdzie mailem.",
   checkout_loading: "Ładowanie bezpiecznej płatności",
   fallback_p: "Moduł płatności ładuje się dłużej niż zwykle.",
   fallback_btn: "Otwórz bezpieczną płatność",
   iframe_title: "Bezpieczna płatność za świąteczny bon podarunkowy",
-  checkout_alt: "Wolisz zapłacić na osobnej stronie? <checkout>Otwórz płatność w\u00a0nowej karcie<sr> (otwiera się w\u00a0nowej karcie)</sr></checkout>",
+  checkout_alt:
+    "Wolisz zapłacić na osobnej stronie? <checkout>Otwórz płatność w\u00a0nowej karcie<sr> (otwiera się w\u00a0nowej karcie)</sr></checkout>",
   faq_eyebrow: "Najczęstsze pytania",
   faq_h2: "Masz pytania? <em>Oto odpowiedzi.</em>",
   q1: "Czy trzeba znać francuski, żeby zacząć?",
@@ -155,8 +183,10 @@ export const pl: Messages = {
   q10: "Czy uczysz dzieci?",
   a10: "Nie, pracuję wyłącznie z\u00a0dorosłymi, indywidualnie. Uczenie dzieci wymaga zupełnie innego podejścia, a\u00a0ja wolę skupić się na tym, co robię najlepiej.",
   final_h2: "W\u00a0te święta podaruj słowa, <em>które zostają.</em>",
-  final_lead: "Cztery lekcje, cały rok na ich wykorzystanie i\u00a0nauczyciel, który z\u00a0każdego spotkania robi chwilę, w\u00a0której wreszcie odważasz się mówić.",
-  final_note: "90\u00a0€ zamiast 100\u00a0€ do 25 grudnia, do 23:59 (czasu paryskiego).",
+  final_lead:
+    "Cztery lekcje, cały rok na ich wykorzystanie i\u00a0nauczyciel, który z\u00a0każdego spotkania robi chwilę, w\u00a0której wreszcie odważasz się mówić.",
+  final_note:
+    "90\u00a0€ zamiast 100\u00a0€ do 25 grudnia, do 23:59 (czasu paryskiego).",
   final_micro: "Masz pytanie, zanim się zdecydujesz? Napisz do mnie: <email/>",
   footer_tagline: "Mów po francusku, bez strachu.",
   nav_footer: "Stopka",
@@ -166,21 +196,25 @@ export const pl: Messages = {
   f_privacy: "Prywatność",
   f_legal: "Nota prawna",
   lang_group: "Język",
-  f_music: "Muzyka: „We Wish You A\u00a0Merry Christmas”, NastelBom, przez Pixabay",
+  f_music:
+    "Muzyka: „We Wish You A\u00a0Merry Christmas”, NastelBom, przez Pixabay",
   m_aria_play: "Włącz muzykę świąteczną",
   m_label: "Muzyka świąteczna",
   s_promo: "<b>90\u00a0€</b><s>100\u00a0€</s><br/>Do 25 grudnia",
   s_after: "<b>100\u00a0€</b><br/>Bon podarunkowy",
   s_btn: "Podaruj",
-  meta_title: "Świąteczny bon podarunkowy: podaruj lekcje francuskiego | Learn French with Damien",
-  meta_desc: "Na święta podaruj francuski: 4 prywatne lekcje online po 50 minut z\u00a0rodzimym nauczycielem. 90\u00a0€ zamiast 100\u00a0€ do 25 grudnia, ważny przez rok.",
+  meta_title:
+    "Świąteczny bon podarunkowy: podaruj lekcje francuskiego | Learn French with Damien",
+  meta_desc:
+    "Na święta podaruj francuski: 4 prywatne lekcje online po 50 minut z\u00a0rodzimym nauczycielem. 90\u00a0€ zamiast 100\u00a0€ do 25 grudnia, ważny przez rok.",
   m_label_on: "Wstrzymaj muzykę",
   m_aria_pause: "Wstrzymaj muzykę świąteczną",
   // 404 page
   nf_title: "Nie znaleziono strony",
   nf_eyebrow: "Błąd 404",
   nf_h1: "Ups, ta strona zgubiła się w\u00a0paryskim metrze.",
-  nf_lead: "Może w\u00a0linku jest literówka, a\u00a0może strona się przeprowadziła. Spokojnie, nawet paryżanie czasem się gubią. Oto droga powrotna:",
+  nf_lead:
+    "Może w\u00a0linku jest literówka, a\u00a0może strona się przeprowadziła. Spokojnie, nawet paryżanie czasem się gubią. Oto droga powrotna:",
   nf_back: "Wróć do świątecznego bonu",
   nf_site: "Przejdź na moją stronę",
   nf_caption: "Nawet rogalik pomylił drogę.",
