@@ -134,7 +134,7 @@ export const en = {
   s4_p: "The first lesson is a relaxed conversation to understand their level and goals. From there, every lesson is built around them.",
   tip: "<b>Good to know:</b> When they book, I'd suggest creating a free client account. That way they can see how many lessons are left, reschedule in a couple of clicks and keep everything in one place. The voucher is valid for 365 days, so there's no rush, and if they'd like to carry on afterwards, the second month is 10% off.",
   perks_eyebrow: "What makes these lessons different",
-  perks_h2: "Not your average French lesson. <em>On purpose.</em>",
+  perks_h2: "Not your average French lesson. <em>On\u00a0purpose.</em>",
   p1_h: "A space free from judgement",
   p1_p: "Mistakes are expected, welcomed and worked through together. When you feel safe, the words start coming.",
   p2_h: "Real, living French",

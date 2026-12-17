@@ -126,7 +126,7 @@ export const fr: Messages = {
   tip: "<b>Bon à savoir\u00a0:</b> je recommande à votre proche de créer un compte client gratuit au moment de réserver. Il verra combien de cours il lui reste, pourra déplacer un cours en deux clics et retrouvera tout au même endroit. Le chèque cadeau est valable un an, rien ne presse. Et s'il a envie de continuer, le deuxième mois bénéficie de 10\u202f% de remise.",
   perks_eyebrow: "Ce qui fait la différence",
   perks_h2:
-    "Des cours de français pas comme les autres. <em>Et c'est voulu.</em>",
+    "Des cours de français pas comme les autres. <em>Et c'est\u00a0voulu.</em>",
   p1_h: "Zéro jugement",
   p1_p: "Les erreurs font partie du jeu\u00a0: on les accueille et on les travaille ensemble. Quand on se sent en confiance, les mots finissent par venir.",
   p2_h: "Du français bien vivant",

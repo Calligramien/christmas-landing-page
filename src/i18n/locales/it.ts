@@ -125,7 +125,8 @@ export const it: Messages = {
   s4_p: "La prima lezione è una chiacchierata tranquilla per capire livello e obiettivi. Da lì, ogni lezione è pensata su misura.",
   tip: "<b>Un consiglio:</b> al momento della prenotazione conviene creare un account cliente gratuito. Così si vede quante lezioni restano, si sposta una lezione in due clic e si ha tutto in un unico posto. Il buono vale un anno, nessuna fretta. E se viene voglia di continuare, il secondo mese ha il 10% di sconto.",
   perks_eyebrow: "Cosa fa la differenza",
-  perks_h2: "Lezioni di francese diverse dal solito. <em>Ed è voluto.</em>",
+  perks_h2:
+    "Lezioni di francese diverse dal solito. <em>Ed è\u00a0voluto.</em>",
   p1_h: "Zero giudizi",
   p1_p: "Gli errori fanno parte del gioco: li accogliamo e ci lavoriamo insieme. Quando ci si sente a proprio agio, le parole arrivano.",
   p2_h: "Un francese vivo",

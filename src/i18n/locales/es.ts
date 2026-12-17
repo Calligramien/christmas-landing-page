@@ -126,7 +126,7 @@ export const es: Messages = {
   s4_p: "La primera clase es una conversación tranquila para ver su nivel y lo que busca. A partir de ahí, cada clase está pensada para esa persona.",
   tip: "<b>Un consejo:</b> recomiendo crear una cuenta de cliente gratuita al reservar. Así se ve cuántas clases quedan, se puede mover una clase en dos clics y todo está en un solo sitio. La tarjeta es válida durante un año, no hay prisa. Y si apetece seguir, el segundo mes tiene un 10\u202f% de descuento.",
   perks_eyebrow: "Lo que marca la diferencia",
-  perks_h2: "Unas clases de francés diferentes. <em>Y a propósito.</em>",
+  perks_h2: "Unas clases de francés diferentes. <em>Y a\u00a0propósito.</em>",
   p1_h: "Cero juicios",
   p1_p: "Los errores forman parte del juego: los recibimos con naturalidad y los trabajamos juntos. Cuando te sientes en confianza, las palabras acaban saliendo.",
   p2_h: "Francés bien vivo",
