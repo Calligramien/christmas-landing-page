@@ -18,8 +18,8 @@
   --muted:#565B68;          /* 6.3:1 contrast on ivory */
   --line:rgba(18,32,58,.12);
 
-  --serif:"Gambetta", "Lora", Georgia, "Times New Roman", serif;
-  --sans:"Plus Jakarta Sans", "Manrope", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --serif:"Gambetta", "Lora", "Gambetta Fallback", "Gambetta Fallback Times", Georgia, "Times New Roman", serif;
+  --sans:"Plus Jakarta Sans", "Manrope", "Jakarta Fallback", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
 
   --radius:18px;
   --radius-sm:12px;

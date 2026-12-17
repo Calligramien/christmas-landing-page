@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { LINKS } from '../../config';
+import { useHasInteracted } from '../../hooks/useHasInteracted';
 import { useInView } from '../../hooks/useInView';
 import { prefersReducedMotion } from '../../hooks/useMediaQuery';
 import { useI18n } from '../../i18n/I18nProvider';
@@ -14,8 +15,9 @@ type Status = 'idle' | 'loading' | 'slow' | 'blocked';
 /**
  * The Acuity checkout, embedded in the page.
  *
- * It costs nothing until it is needed: the frame and Acuity's script only load when the
- * visitor gets close to it, or as soon as they press a "Give this voucher" button.
+ * It costs nothing until it is needed: the frame and Acuity's script only load when a visitor
+ * who is scrolling through the page gets close to it, or as soon as they press a
+ * "Give this voucher" button. Acuity's checkout is heavy, so it never loads with the page itself.
  * If Acuity is slow or blocked (ad blocker, strict browser), a clean button to open
  * the checkout in a new tab takes its place.
  */
@@ -23,9 +25,10 @@ export function Checkout() {
   const { t, rich } = useI18n();
   const { isRequested, requestCheckout, focusRequests } = useCheckout();
   const box = useRef<HTMLDivElement>(null);
-  const isNear = useInView(box, { rootMargin: '900px 0px', once: true });
+  const isNear = useInView(box, { rootMargin: '700px 0px', once: true });
+  const hasInteracted = useHasInteracted();
   const [status, setStatus] = useState<Status>('idle');
-  const shouldLoad = isRequested || isNear;
+  const shouldLoad = isRequested || (isNear && hasInteracted);
 
   // Load once, the first time it is needed.
   useEffect(() => {
@@ -50,10 +53,30 @@ export function Checkout() {
   }, []);
 
   // Each click on a "Give this voucher" button brings the checkout into view.
+  // Sections the visitor has not seen yet are only laid out on arrival (see content-visibility
+  // in base.css), so their real height can differ a little from the estimate: once the scroll
+  // has finished, a second, short scroll corrects the landing point if needed.
   useEffect(() => {
-    if (focusRequests === 0 || !box.current) return;
-    box.current.scrollIntoView({ behavior: prefersReducedMotion() ? 'auto' : 'smooth', block: 'start' });
-    box.current.focus({ preventScroll: true });
+    const target = box.current;
+    if (focusRequests === 0 || !target) return;
+    const behavior: ScrollBehavior = prefersReducedMotion() ? 'auto' : 'smooth';
+    target.scrollIntoView({ behavior, block: 'start' });
+    target.focus({ preventScroll: true });
+
+    let corrections = 0;
+    const correct = () => {
+      if (corrections++ >= 2 || Math.abs(target.getBoundingClientRect().top - scrollMargin(target)) < 24) return;
+      target.scrollIntoView({ behavior, block: 'start' });
+    };
+    const onScrollEnd = () => correct();
+    window.addEventListener('scrollend', onScrollEnd);
+    const fallback = window.setTimeout(correct, 1200); // browsers without the "scrollend" event
+    const stop = window.setTimeout(() => window.removeEventListener('scrollend', onScrollEnd), 4000);
+    return () => {
+      window.removeEventListener('scrollend', onScrollEnd);
+      window.clearTimeout(fallback);
+      window.clearTimeout(stop);
+    };
   }, [focusRequests]);
 
   const statusClass = status === 'slow' ? ' is-slow' : status === 'blocked' ? ' is-blocked' : '';
@@ -87,4 +110,9 @@ export function Checkout() {
       <p className="checkout-alt">{rich('checkout_alt')}</p>
     </div>
   );
+}
+
+/** Space kept above the checkout when scrolling to it (scroll-margin-top in the CSS). */
+function scrollMargin(element: HTMLElement): number {
+  return parseFloat(getComputedStyle(element).scrollMarginTop) || 0;
 }
